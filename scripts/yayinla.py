@@ -147,7 +147,7 @@ def main():
 
     if a.kontrol:
         k = meta.kimlik()
-        print(f"Bağlantı tamam: Facebook sayfası '{k['page_name']}', Instagram @{k['ig_user']}")
+        print(f"Bağlantı tamam: Facebook sayfası '{k['page_name']}', Instagram @{k['ig_user']}, {k['anahtar']}")
         return 0
 
     plan = oku()
