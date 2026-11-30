@@ -3,7 +3,7 @@ import os
 import time
 import requests
 
-API = os.environ.get("GRAPH_API_VERSION", "v23.0")
+API = os.environ.get("GRAPH_API_VERSION", "v27.0")
 BASE = f"https://graph.facebook.com/{API}"
 PAGES_URL = os.environ.get("PAGES_URL", "https://yusufnoon.github.io/numo-paylasim")
 
@@ -53,7 +53,15 @@ _kimlik = {}
 def kimlik():
     """Sayfa ve bağlı Instagram hesabının kimliklerini döndürür."""
     if not _kimlik:
-        j = get("me", fields="id,name,instagram_business_account{id,username}")
+        try:
+            j = get("me", fields="id,name,instagram_business_account{id,username}")
+        except MetaHata:
+            # Kullanıcı / sistem kullanıcısı anahtarı verilmişse sayfa anahtarına geç.
+            hesaplar = get("me/accounts", fields="id,name,access_token,instagram_business_account{id,username}").get("data", [])
+            j = next((h for h in hesaplar if "numo" in h.get("name", "").lower()), hesaplar[0] if hesaplar else None)
+            if not j:
+                raise MetaHata("Anahtarın erişebildiği bir Facebook sayfası yok.")
+            os.environ["META_PAGE_TOKEN"] = j["access_token"]
         ig = j.get("instagram_business_account") or {}
         if not ig.get("id"):
             raise MetaHata("Sayfaya bağlı Instagram işletme hesabı bulunamadı.")
