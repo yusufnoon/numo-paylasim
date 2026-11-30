@@ -1,8 +1,6 @@
 {
- "guncelleme": "2026-11-30T14:58+03:00",
- "hatalar": [
-  "facebook: OAuthException 10/: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
- ],
+ "guncelleme": "2026-11-30T14:59+03:00",
+ "hatalar": [],
  "instagram": {
   "id": "17841447025057741",
   "followers_count": 0,
@@ -22,7 +20,16 @@
    "website_clicks": 0
   }
  },
- "facebook": {},
+ "facebook": {
+  "name": "Numo",
+  "followers_count": 0,
+  "fan_count": 0,
+  "id": "1177751438765971",
+  "dun": {
+   "page_views_total": 0,
+   "page_post_engagements": 0
+  }
+ },
  "tiktok": null,
  "gonderiler": [
   {
