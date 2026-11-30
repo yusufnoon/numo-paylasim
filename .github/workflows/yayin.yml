@@ -1,0 +1,56 @@
+name: Paylaşım
+
+# Yalnızca üç paylaşım saatinde çalışır (İstanbul 12:30, 17:30, 20:30).
+# Cron ~18 dk önce tetiklenir, betik gönderinin saatini bekleyip tam zamanında paylaşır.
+on:
+  schedule:
+    - cron: "12 9 * * *"
+    - cron: "12 14 * * *"
+    - cron: "12 17 * * *"
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "kontrol = yalnızca bağlantıyı dene, kuru = ne paylaşılacağını göster, paylas = zamanı gelmişleri paylaş"
+        default: kontrol
+        type: choice
+        options: [kontrol, kuru, paylas]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: paylasim
+  cancel-in-progress: false
+
+jobs:
+  paylas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Paylaş
+        id: paylas
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          GIT_PUSH: "1"
+        run: |
+          git config user.name "numo-paylasim[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          MOD="${{ github.event.inputs.mod }}"
+          if [ "$MOD" = "kontrol" ]; then python scripts/yayinla.py --kontrol
+          elif [ "$MOD" = "kuru" ]; then python scripts/yayinla.py --kuru --bekle 1440
+          elif [ "$MOD" = "paylas" ]; then python scripts/yayinla.py
+          else python scripts/yayinla.py --bekle 45
+          fi
+      - name: Hata bildirimi
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Paylaşım hatası $(date -u +%F' '%H:%M) UTC" \
+            --body "Ayrıntı: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

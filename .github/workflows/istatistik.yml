@@ -1,0 +1,36 @@
+name: İstatistik
+
+# Her gece bir kez (İstanbul 00:40).
+on:
+  schedule:
+    - cron: "40 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: istatistik
+  cancel-in-progress: true
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Topla ve işle
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python scripts/istatistik.py
+      - name: Kaydet
+        run: |
+          git config user.name "numo-paylasim[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/istatistik
+          git diff --cached --quiet || git commit -q -m "istatistik $(date -u +%F)"
+          git pull -q --rebase && git push -q

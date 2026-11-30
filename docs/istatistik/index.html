@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Numo · İstatistik</title>
+<style>
+:root{--bg:#13111c;--kart:#1c1928;--cizgi:#2c2840;--yazi:#f3ecdc;--soluk:#a39cb5;--altin:#e2c687;--yesil:#8fd19e;--kirmizi:#e89090}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--yazi);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif}
+main{max-width:1100px;margin:0 auto;padding:32px 20px 60px}
+h1{font:600 30px Georgia,"Playfair Display",serif;margin:0}h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soluk);margin:36px 0 12px;font-weight:600}
+.ust{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}.ust small{color:var(--soluk)}
+.izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:16px}
+.kart b{display:block;font-size:28px;font-weight:600;font-variant-numeric:tabular-nums}.kart span{color:var(--soluk);font-size:13px}
+.kart i{font-style:normal;font-size:12px;margin-left:6px}.art{color:var(--yesil)}.eks{color:var(--kirmizi)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--cizgi);white-space:nowrap}
+th{color:var(--soluk);font-weight:500;font-size:12px}th:first-child,td:first-child{text-align:left;white-space:normal}
+td a{color:var(--yazi);text-decoration:none}td a:hover{color:var(--altin)}
+.rozet{font-size:11px;padding:2px 7px;border-radius:99px;background:var(--cizgi);color:var(--soluk);margin-right:6px}
+.yildiz{color:var(--altin)}.tablo{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:6px 12px;overflow-x:auto}
+svg{width:100%;height:160px;display:block}.uyari{background:#3a2424;border:1px solid #6b3a3a;border-radius:12px;padding:12px 14px;margin-top:16px}
+.bos{color:var(--soluk);padding:40px 0;text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <div class="ust"><h1>Numo · İstatistik</h1><small id="guncel"></small></div>
+  <div id="uyari"></div>
+  <h2>Hesaplar</h2><div class="izgara" id="hesaplar"></div>
+  <h2>Takipçi seyri</h2><div class="kart"><svg id="grafik" viewBox="0 0 1000 160" preserveAspectRatio="none"></svg><div id="lejant" style="font-size:12px;color:var(--soluk)"></div></div>
+  <h2>Format karşılaştırması</h2><div class="tablo"><table id="tur"></table></div>
+  <h2>Saat karşılaştırması</h2><div class="tablo"><table id="saat"></table></div>
+  <h2>Gönderiler</h2><div class="tablo"><table id="liste"></table></div>
+</main>
+<script>
+const f = n => n == null ? "–" : Number(n).toLocaleString("tr-TR");
+const y = n => n == null ? "–" : "%" + Number(n).toLocaleString("tr-TR", {maximumFractionDigits: 1});
+const kacis = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+Promise.all([fetch("son.json").then(r => r.json()), fetch("gecmis.json").then(r => r.json())])
+.then(([r, g]) => {
+  document.getElementById("guncel").textContent = "Son güncelleme " + new Date(r.guncelleme).toLocaleString("tr-TR", {dateStyle: "medium", timeStyle: "short"});
+  if (r.hatalar && r.hatalar.length) document.getElementById("uyari").innerHTML = '<div class="uyari">' + r.hatalar.map(kacis).join("<br>") + "</div>";
+  const once = g.length > 7 ? g[g.length - 8] : g[0] || {}, son = g[g.length - 1] || {};
+  const fark = (a, b) => { if (a == null || b == null) return ""; const d = a - b; return d ? `<i class="${d > 0 ? "art" : "eks"}">${d > 0 ? "+" : ""}${f(d)} / 7 gün</i>` : ""; };
+  const kartlar = [
+    ["Instagram takipçi", r.instagram?.followers_count, fark(son.ig_takipci, once.ig_takipci)],
+    ["Instagram dünkü erişim", r.instagram?.dun?.reach, ""],
+    ["Instagram dünkü izlenme", r.instagram?.dun?.views, ""],
+    ["Instagram profil ziyareti", r.instagram?.dun?.profile_views, ""],
+    ["Facebook takipçi", r.facebook?.followers_count, fark(son.fb_takipci, once.fb_takipci)],
+    ["TikTok takipçi", r.tiktok?.takipci, r.tiktok?.tarih ? `<i>${kacis(r.tiktok.tarih)}</i>` : ""],
+  ];
+  document.getElementById("hesaplar").innerHTML = kartlar.map(([a, v, e]) => `<div class="kart"><b>${f(typeof v === "object" ? null : v)}${e}</b><span>${a}</span></div>`).join("");
+  // takipçi grafiği
+  const seriler = [["ig_takipci", "#e2c687", "Instagram"], ["fb_takipci", "#8fb3e8", "Facebook"], ["tiktok_takipci", "#e89090", "TikTok"]];
+  const tum = g.flatMap(d => seriler.map(([k]) => d[k]).filter(v => v != null)), ust = Math.max(10, ...tum);
+  const svg = seriler.map(([k, renk]) => { const n = g.filter(d => d[k] != null); if (n.length < 2) return "";
+    const pts = n.map(d => `${(g.indexOf(d) / Math.max(1, g.length - 1)) * 1000},${150 - (d[k] / ust) * 140}`).join(" ");
+    return `<polyline points="${pts}" fill="none" stroke="${renk}" stroke-width="2.5" vector-effect="non-scaling-stroke"/>`; }).join("");
+  document.getElementById("grafik").innerHTML = svg || '<text x="500" y="85" text-anchor="middle" fill="#a39cb5" font-size="14">Birkaç gün veri birikince çizgi oluşacak</text>';
+  document.getElementById("lejant").innerHTML = seriler.map(([, c, a]) => `<span style="color:${c}">●</span> ${a}`).join(" &nbsp; ");
+  const kir = (id, veri) => {
+    const sat = Object.entries(veri || {}).sort((a, b) => (b[1].ort_etkilesim_orani || 0) - (a[1].ort_etkilesim_orani || 0));
+    document.getElementById(id).innerHTML = "<tr><th></th><th>Adet</th><th>Ort. erişim</th><th>Ort. izlenme</th><th>Etkileşim oranı</th><th>Kaydetme</th><th>Paylaşma</th></tr>" +
+      (sat.length ? sat.map(([k, v]) => `<tr><td>${kacis(k)}</td><td>${f(v.adet)}</td><td>${f(v.ort_erisim)}</td><td>${f(v.ort_izlenme)}</td><td>${y(v.ort_etkilesim_orani)}</td><td>${f(v.toplam_kaydetme)}</td><td>${f(v.toplam_paylasma)}</td></tr>`).join("") : '<tr><td colspan="7" class="bos">Henüz veri yok</td></tr>');
+  };
+  kir("tur", r.kirilim?.tur); kir("saat", r.kirilim?.saat_dilimi);
+  const enIyi = new Set(r.en_iyi || []);
+  document.getElementById("liste").innerHTML = "<tr><th>Gönderi</th><th>Erişim</th><th>İzlenme</th><th>Beğeni</th><th>Yorum</th><th>Kaydetme</th><th>Paylaşma</th><th>Etkileşim</th></tr>" +
+    ((r.gonderiler || []).map(p => `<tr><td>${enIyi.has(p.id) ? '<span class="yildiz">★ </span>' : ""}<span class="rozet">${p.platform === "instagram" ? "IG" : "FB"} · ${kacis(p.tur)}</span><a href="${kacis(p.link)}" target="_blank" rel="noopener">${kacis(p.baslik) || "(metinsiz)"}</a></td><td>${f(p.reach)}</td><td>${f(p.views)}</td><td>${f(p.begeni)}</td><td>${f(p.yorum)}</td><td>${f(p.saved)}</td><td>${f(p.shares)}</td><td>${y(p.etkilesim_orani)}</td></tr>`).join("") || '<tr><td colspan="8" class="bos">İlk veriler bu gece gelecek</td></tr>');
+})
+.catch(() => { document.querySelector("main").insertAdjacentHTML("beforeend", '<p class="bos">İlk rapor bu gece oluşacak.</p>'); });
+</script>
+</body>
+</html>
