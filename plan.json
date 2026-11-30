@@ -13,7 +13,7 @@
     "instagram",
     "facebook"
    ],
-   "onay": false,
+   "onay": true,
    "durum": "bekliyor",
    "sonuc": {},
    "kapak": "30-11/kapak-hz.jpg"
@@ -113,7 +113,7 @@
     "instagram",
     "facebook"
    ],
-   "onay": false,
+   "onay": true,
    "durum": "bekliyor",
    "sonuc": {},
    "kapak": "02-12/kapak-1.jpg"
@@ -179,7 +179,7 @@
     "instagram",
     "facebook"
    ],
-   "onay": false,
+   "onay": true,
    "durum": "bekliyor",
    "sonuc": {},
    "kapak": "03-12/kapak-4.jpg"
@@ -229,7 +229,7 @@
     "instagram",
     "facebook"
    ],
-   "onay": false,
+   "onay": true,
    "durum": "bekliyor",
    "sonuc": {},
    "kapak": "04-12/kapak-iir.jpg"
@@ -295,7 +295,7 @@
     "instagram",
     "facebook"
    ],
-   "onay": false,
+   "onay": true,
    "durum": "bekliyor",
    "sonuc": {},
    "kapak": "05-12/kapak-ajss.jpg"
@@ -361,7 +361,7 @@
     "instagram",
     "facebook"
    ],
-   "onay": false,
+   "onay": true,
    "durum": "bekliyor",
    "sonuc": {},
    "kapak": "06-12/kapak-bkt.jpg"
