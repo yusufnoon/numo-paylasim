@@ -115,14 +115,31 @@ def instagram(eslesme):
 def facebook(eslesme):
     k = meta.kimlik()
     sayfa = k["page_id"]
-    hesap = meta.get(sayfa, fields="name,followers_count,fan_count")
+    try:
+        hesap = meta.get(sayfa, fields="name,followers_count,fan_count")
+    except meta.MetaHata as e:
+        hesap = {"hata": str(e)[:200]}
     hesap["dun"] = dene_metrikler(
         sayfa, ["page_views_total", "page_post_engagements", "page_impressions_unique", "page_media_view", "page_follows"],
         period="day")
+    # Sayfanın tüm gönderilerini okumak ek izin istiyor; olmazsa otomasyonun paylaştıklarına bakılır.
+    alanlar = "id,message,created_time,permalink_url,shares,reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)"
+    ham = []
+    for uc in ("published_posts", "posts"):
+        try:
+            ham = meta.get(f"{sayfa}/{uc}", fields=alanlar, limit=50).get("data", [])
+            break
+        except meta.MetaHata:
+            continue
+    if not ham:
+        for pid in eslesme:
+            try:
+                ham.append(meta.get(pid, fields=alanlar))
+            except meta.MetaHata:
+                pass
     gonderiler = []
-    j = meta.get(f"{sayfa}/posts", fields="id,message,created_time,permalink_url,shares,reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)", limit=50)
-    for g in j.get("data", []):
-        ins = dene_metrikler(g["id"], ["post_impressions_unique", "post_media_view", "post_clicks", "post_reactions_by_type_total", "post_video_views"])
+    for g in ham:
+        ins = dene_metrikler(g["id"], ["post_impressions_unique", "post_media_view", "post_clicks", "post_video_views"])
         p = eslesme.get(g["id"])
         reaksiyon = g.get("reactions", {}).get("summary", {}).get("total_count", 0)
         yorum = g.get("comments", {}).get("summary", {}).get("total_count", 0)
@@ -131,7 +148,7 @@ def facebook(eslesme):
             "platform": "facebook",
             "id": g["id"],
             "plan_id": p["id"] if p else None,
-            "tur": (p or {}).get("tur", "").replace("reels", "Reels").replace("gorsel", "Görsel") or "Gönderi",
+            "tur": {"reels": "Reels", "gorsel": "Görsel"}.get((p or {}).get("tur"), "Gönderi"),
             "zaman": g.get("created_time"),
             "link": g.get("permalink_url"),
             "baslik": (g.get("message") or "").split("\n")[0][:90],
