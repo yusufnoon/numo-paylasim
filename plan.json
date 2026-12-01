@@ -204,9 +204,9 @@
   {
    "id": "2026-12-03-sohbet",
    "zaman": "2026-12-03T20:30",
-   "tur": "gorsel",
+   "tur": "reels",
    "medya": [
-    "03-12/sohbet-dmv.jpg"
+    "03-12/sohbet-dmv.mp4"
    ],
    "metin": "Her grupta bir Merve var.\nAdı D, M ya da V ile başlıyorsa plan ondan sorulur.\n\nGrubundaki o kişiyi etiketle.\n\n#numeroloji #isim #numo",
    "platformlar": [
@@ -215,7 +215,9 @@
    ],
    "onay": true,
    "durum": "bekliyor",
-   "sonuc": {}
+   "sonuc": {},
+   "kapak": "03-12/sohbet-dmv-kapak.jpg",
+   "not": "1 Ara: görselden reels'e çevrildi (takipçi 0 iken görsel/kaydırmalı erişim almıyor). Eski görsel: 03-12/sohbet-dmv.jpg"
   },
   {
    "id": "2026-12-03-2230-reels-4",
@@ -339,9 +341,9 @@
   {
    "id": "2026-12-05-tatil",
    "zaman": "2026-12-05T20:30",
-   "tur": "gorsel",
+   "tur": "reels",
    "medya": [
-    "05-12/tatil-dmv-en.jpg"
+    "05-12/tatil-dmv-en.mp4"
    ],
    "metin": "Tatil planı yaparken iki tip insan var.\nSen hangisisin? Yorumlara D M V ya da E N yaz.\n\nTatil arkadaşına gönder.\n\n#numeroloji #tatil #numo",
    "platformlar": [
@@ -350,7 +352,9 @@
    ],
    "onay": true,
    "durum": "bekliyor",
-   "sonuc": {}
+   "sonuc": {},
+   "kapak": "05-12/tatil-dmv-en-kapak.jpg",
+   "not": "1 Ara: görselden reels'e çevrildi (takipçi 0 iken görsel/kaydırmalı erişim almıyor). Eski görsel: 05-12/tatil-dmv-en.jpg"
   },
   {
    "id": "2026-12-05-2230-reels-ajss",
@@ -406,9 +410,9 @@
   {
    "id": "2026-12-06-liste",
    "zaman": "2026-12-06T20:30",
-   "tur": "gorsel",
+   "tur": "reels",
    "medya": [
-    "06-12/liste-gpy.jpg"
+    "06-12/liste-gpy.mp4"
    ],
    "metin": "Sepette üç haftadır bekleyen bir ürün var mı?\nAdın G, P ya da Y ile başlıyorsa hiç şaşırmadık.\n\nBunu o kişiye gönder.\n\n#numeroloji #isim #numo",
    "platformlar": [
@@ -417,7 +421,9 @@
    ],
    "onay": true,
    "durum": "bekliyor",
-   "sonuc": {}
+   "sonuc": {},
+   "kapak": "06-12/liste-gpy-kapak.jpg",
+   "not": "1 Ara: görselden reels'e çevrildi (takipçi 0 iken görsel/kaydırmalı erişim almıyor). Eski görsel: 06-12/liste-gpy.jpg"
   },
   {
    "id": "2026-12-06-2230-reels-bkt",

@@ -22,6 +22,7 @@ td a{color:var(--yazi);text-decoration:none}td a:hover{color:var(--altin)}
 .yildiz{color:var(--altin)}.tablo{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:6px 12px;overflow-x:auto}
 svg{width:100%;height:160px;display:block}.uyari{background:#3a2424;border:1px solid #6b3a3a;border-radius:12px;padding:12px 14px;margin-top:16px}
 .bos{color:var(--soluk);padding:40px 0;text-align:center}
+.zayif{color:var(--soluk);opacity:.6}.not{color:var(--soluk);font-size:12px;margin:8px 2px 0}
 </style>
 </head>
 <body>
@@ -33,10 +34,12 @@ svg{width:100%;height:160px;display:block}.uyari{background:#3a2424;border:1px s
   <h2>Format karşılaştırması</h2><div class="tablo"><table id="tur"></table></div>
   <h2>Saat karşılaştırması</h2><div class="tablo"><table id="saat"></table></div>
   <h2>Gönderiler</h2><div class="tablo"><table id="liste"></table></div>
+  <p class="not">Oranlar erişime bölünür. Erişimi 300'ün altındaki gönderilerin oranları soluk gösterilir: o seviyede tek bir kaydetme bile oranı uçurur. Tamamlama = ortalama izlenme süresi ÷ video süresi; tekrar izlemeler yüzünden %100'ü geçebilir. ★ = erişim başına en çok paylaşılan/kaydedilen (reklam adayı).</p>
 </main>
 <script>
 const f = n => n == null ? "–" : Number(n).toLocaleString("tr-TR");
 const y = n => n == null ? "–" : "%" + Number(n).toLocaleString("tr-TR", {maximumFractionDigits: 1});
+const yz = (n, ok) => n == null ? "–" : (ok ? y(n) : `<span class="zayif">${y(n)}</span>`);
 const kacis = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 Promise.all([fetch("son.json").then(r => r.json()), fetch("gecmis.json").then(r => r.json())])
 .then(([r, g]) => {
@@ -44,11 +47,12 @@ Promise.all([fetch("son.json").then(r => r.json()), fetch("gecmis.json").then(r 
   if (r.hatalar && r.hatalar.length) document.getElementById("uyari").innerHTML = '<div class="uyari">' + r.hatalar.map(kacis).join("<br>") + "</div>";
   const once = g.length > 7 ? g[g.length - 8] : g[0] || {}, son = g[g.length - 1] || {};
   const fark = (a, b) => { if (a == null || b == null) return ""; const d = a - b; return d ? `<i class="${d > 0 ? "art" : "eks"}">${d > 0 ? "+" : ""}${f(d)} / 7 gün</i>` : ""; };
+  const gun = r.veri_gunu ? " · " + new Date(r.veri_gunu + "T12:00").toLocaleDateString("tr-TR", {day: "numeric", month: "long"}) : " · dün";
   const kartlar = [
     ["Instagram takipçi", r.instagram?.followers_count, fark(son.ig_takipci, once.ig_takipci)],
-    ["Instagram dünkü erişim", r.instagram?.dun?.reach, ""],
-    ["Instagram dünkü izlenme", r.instagram?.dun?.views, ""],
-    ["Instagram profil ziyareti", r.instagram?.dun?.profile_views, ""],
+    ["Instagram erişim" + gun, r.instagram?.dun?.reach, ""],
+    ["Instagram izlenme" + gun, r.instagram?.dun?.views, ""],
+    ["Instagram profil ziyareti" + gun, r.instagram?.dun?.profile_views, ""],
     ["Facebook takipçi", r.facebook?.followers_count, fark(son.fb_takipci, once.fb_takipci)],
     ["TikTok takipçi", r.tiktok?.takipci, r.tiktok?.tarih ? `<i>${kacis(r.tiktok.tarih)}</i>` : ""],
   ];
@@ -63,13 +67,13 @@ Promise.all([fetch("son.json").then(r => r.json()), fetch("gecmis.json").then(r 
   document.getElementById("lejant").innerHTML = seriler.map(([, c, a]) => `<span style="color:${c}">●</span> ${a}`).join(" &nbsp; ");
   const kir = (id, veri) => {
     const sat = Object.entries(veri || {}).sort((a, b) => (b[1].ort_etkilesim_orani || 0) - (a[1].ort_etkilesim_orani || 0));
-    document.getElementById(id).innerHTML = "<tr><th></th><th>Adet</th><th>Ort. erişim</th><th>Ort. izlenme</th><th>Etkileşim oranı</th><th>Kaydetme</th><th>Paylaşma</th></tr>" +
-      (sat.length ? sat.map(([k, v]) => `<tr><td>${kacis(k)}</td><td>${f(v.adet)}</td><td>${f(v.ort_erisim)}</td><td>${f(v.ort_izlenme)}</td><td>${y(v.ort_etkilesim_orani)}</td><td>${f(v.toplam_kaydetme)}</td><td>${f(v.toplam_paylasma)}</td></tr>`).join("") : '<tr><td colspan="7" class="bos">Henüz veri yok</td></tr>');
+    document.getElementById(id).innerHTML = "<tr><th></th><th>Adet</th><th>Ort. erişim</th><th>Ort. izlenme</th><th>Tamamlama</th><th>Paylaşma oranı</th><th>Kaydetme oranı</th><th>Etkileşim oranı</th></tr>" +
+      (sat.length ? sat.map(([k, v]) => `<tr><td>${kacis(k)}</td><td>${f(v.adet)}</td><td>${f(v.ort_erisim)}</td><td>${f(v.ort_izlenme)}</td><td>${y(v.ort_tamamlama_orani)}</td><td>${y(v.ort_paylasma_orani)}</td><td>${y(v.ort_kaydetme_orani)}</td><td>${y(v.ort_etkilesim_orani)}</td></tr>`).join("") : '<tr><td colspan="8" class="bos">Henüz veri yok</td></tr>');
   };
   kir("tur", r.kirilim?.tur); kir("saat", r.kirilim?.saat_dilimi);
   const enIyi = new Set(r.en_iyi || []);
-  document.getElementById("liste").innerHTML = "<tr><th>Gönderi</th><th>Erişim</th><th>İzlenme</th><th>Beğeni</th><th>Yorum</th><th>Kaydetme</th><th>Paylaşma</th><th>Etkileşim</th></tr>" +
-    ((r.gonderiler || []).map(p => `<tr><td>${enIyi.has(p.id) ? '<span class="yildiz">★ </span>' : ""}<span class="rozet">${p.platform === "instagram" ? "IG" : "FB"} · ${kacis(p.tur)}</span><a href="${kacis(p.link)}" target="_blank" rel="noopener">${kacis(p.baslik) || "(metinsiz)"}</a></td><td>${f(p.reach)}</td><td>${f(p.views)}</td><td>${f(p.begeni)}</td><td>${f(p.yorum)}</td><td>${f(p.saved)}</td><td>${f(p.shares)}</td><td>${y(p.etkilesim_orani)}</td></tr>`).join("") || '<tr><td colspan="8" class="bos">İlk veriler bu gece gelecek</td></tr>');
+  document.getElementById("liste").innerHTML = "<tr><th>Gönderi</th><th>Erişim</th><th>İzlenme</th><th>Süre</th><th>Ort. izlenme</th><th>Tamamlama</th><th>Paylaşma</th><th>Kaydetme</th><th>Paylaşma oranı</th><th>Kaydetme oranı</th><th>Etkileşim oranı</th></tr>" +
+    ((r.gonderiler || []).map(p => `<tr><td>${enIyi.has(p.id) ? '<span class="yildiz">★ </span>' : ""}<span class="rozet">${p.platform === "instagram" ? "IG" : "FB"} · ${kacis(p.tur)}</span><a href="${kacis(p.link)}" target="_blank" rel="noopener">${kacis(p.baslik) || "(metinsiz)"}</a></td><td>${f(p.reach)}</td><td>${f(p.views)}</td><td>${p.sure_sn ? f(p.sure_sn) + " sn" : "–"}</td><td>${p.ig_reels_avg_watch_time ? (p.ig_reels_avg_watch_time / 1000).toLocaleString("tr-TR", {maximumFractionDigits: 1}) + " sn" : "–"}</td><td>${yz(p.tamamlama_orani, p.guvenilir)}</td><td>${f(p.shares)}</td><td>${f(p.saved)}</td><td>${yz(p.paylasma_orani, p.guvenilir)}</td><td>${yz(p.kaydetme_orani, p.guvenilir)}</td><td>${yz(p.etkilesim_orani, p.guvenilir)}</td></tr>`).join("") || '<tr><td colspan="11" class="bos">İlk veriler bu gece gelecek</td></tr>');
 })
 .catch(() => { document.querySelector("main").insertAdjacentHTML("beforeend", '<p class="bos">İlk rapor bu gece oluşacak.</p>'); });
 </script>

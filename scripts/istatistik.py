@@ -18,6 +18,7 @@ import meta  # noqa: E402
 TR = dt.timezone(dt.timedelta(hours=3))
 KOK = os.path.join(os.path.dirname(__file__), "..")
 CIKTI = os.path.join(KOK, "docs", "istatistik")
+GUVENILIR_ERISIM = 300
 
 
 def dene_metrikler(yol, metrikler, **ek):
@@ -71,7 +72,57 @@ def saat_dilimi(zaman_str):
         return "Öğle (12:30)"
     if h < 19:
         return "Akşamüstü (17:30)"
-    return "Akşam (20:30)"
+    if h < 22:
+        return "Akşam (20:30)"
+    return "Gece (22:30)"
+
+
+def mp4_suresi(yol):
+    """MP4 dosyasının süresini (sn) moov/mvhd kutusundan okur; ek araç gerektirmez."""
+    import struct
+    try:
+        with open(yol, "rb") as f:
+            veri = f.read()
+    except OSError:
+        return None
+
+    def kutular(bas, son):
+        i = bas
+        while i + 8 <= son:
+            boy, tip = struct.unpack(">I4s", veri[i:i + 8])
+            ust = 8
+            if boy == 1:
+                boy = struct.unpack(">Q", veri[i + 8:i + 16])[0]
+                ust = 16
+            elif boy == 0:
+                boy = son - i
+            if boy < ust:
+                return
+            yield tip, i + ust, i + boy
+            i += boy
+
+    for tip, b, s in kutular(0, len(veri)):
+        if tip != b"moov":
+            continue
+        for tip2, b2, _ in kutular(b, s):
+            if tip2 == b"mvhd":
+                surum = veri[b2]
+                if surum == 1:
+                    olcek, sure = struct.unpack(">IQ", veri[b2 + 20:b2 + 32])
+                else:
+                    olcek, sure = struct.unpack(">II", veri[b2 + 12:b2 + 20])
+                return round(sure / olcek, 1) if olcek else None
+    return None
+
+
+def video_suresi(plan_gonderi):
+    """Plandaki gönderinin videosunun süresi (docs/medya altından)."""
+    if not plan_gonderi:
+        return None
+    for m in plan_gonderi.get("medya", []):
+        if m.endswith(".mp4"):
+            return mp4_suresi(os.path.join(KOK, "docs", "medya", m))
+    return None
 
 
 def instagram(eslesme):
@@ -97,7 +148,15 @@ def instagram(eslesme):
             metr += ["profile_visits", "follows"]
         ins = dene_metrikler(m["id"], metr)
         p = eslesme.get(m["id"])
+        ek = {}
+        if reels:
+            sure = video_suresi(p)
+            ort_ms = sayi(ins.get("ig_reels_avg_watch_time"))
+            ek["sure_sn"] = sure
+            # Ortalama izlenme süresi / video süresi. Tekrar izlemeler yüzünden %100'ü geçebilir.
+            ek["tamamlama_orani"] = round(100 * ort_ms / 1000 / sure, 1) if sure and ort_ms else None
         gonderiler.append({
+            **ek,
             "platform": "instagram",
             "id": m["id"],
             "plan_id": p["id"] if p else None,
@@ -173,14 +232,22 @@ def isle(gonderiler):
         g["kaydetme_orani"] = round(100 * (g.get("saved") or 0) / erisim, 2) if erisim else None
         g["paylasma_orani"] = round(100 * (g.get("shares") or 0) / erisim, 2) if erisim else None
         g["saat_dilimi"] = saat_dilimi(g.get("zaman") or "")
+        # 300 erişimin altında tek bir kaydetme bile oranı uçurur; bu gönderilerin oranları gürültüdür.
+        g["guvenilir"] = erisim >= GUVENILIR_ERISIM
+
+    def ort(grup, alan, basamak=2):
+        v = [g[alan] for g in grup if g.get(alan) is not None]
+        return round(statistics.mean(v), basamak) if v else None
 
     def ozet(grup):
-        oranlar = [g["etkilesim_orani"] for g in grup if g["etkilesim_orani"] is not None]
         return {
             "adet": len(grup),
             "ort_erisim": round(statistics.mean([g.get("reach") or 0 for g in grup])) if grup else 0,
             "ort_izlenme": round(statistics.mean([g.get("views") or 0 for g in grup])) if grup else 0,
-            "ort_etkilesim_orani": round(statistics.mean(oranlar), 2) if oranlar else None,
+            "ort_etkilesim_orani": ort(grup, "etkilesim_orani"),
+            "ort_tamamlama_orani": ort(grup, "tamamlama_orani", 1),
+            "ort_kaydetme_orani": ort(grup, "kaydetme_orani"),
+            "ort_paylasma_orani": ort(grup, "paylasma_orani"),
             "toplam_kaydetme": sum(g.get("saved") or 0 for g in grup),
             "toplam_paylasma": sum(g.get("shares") or 0 for g in grup),
         }
@@ -191,8 +258,16 @@ def isle(gonderiler):
         for g in gonderiler:
             gruplar.setdefault(g.get(anahtar) or "?", []).append(g)
         kirilim[anahtar] = {k: ozet(v) for k, v in gruplar.items()}
-    puanli = [g for g in gonderiler if g.get("reach")]
-    en_iyi = sorted(puanli, key=lambda g: ((g.get("shares") or 0) * 3 + (g.get("saved") or 0) * 2 + (g.get("total_interactions") or 0), g.get("reach") or 0), reverse=True)[:5]
+    def puan(g):
+        return (g.get("shares") or 0) * 3 + (g.get("saved") or 0) * 2 + (g.get("total_interactions") or 0)
+
+    # Önce yeterli erişimi olanlar, erişim başına puana göre (reklama aday seçimi buna dayanır);
+    # hiç yoksa mutlak puana göre.
+    guvenilir = [g for g in gonderiler if g.get("guvenilir")]
+    if guvenilir:
+        en_iyi = sorted(guvenilir, key=lambda g: (puan(g) / g["reach"], g["reach"]), reverse=True)[:5]
+    else:
+        en_iyi = sorted((g for g in gonderiler if g.get("reach")), key=lambda g: (puan(g), g.get("reach") or 0), reverse=True)[:5]
     return kirilim, [g["id"] for g in en_iyi]
 
 
@@ -221,9 +296,13 @@ def main():
 
     gecmis_yol = os.path.join(CIKTI, "gecmis.json")
     gecmis = json.load(open(gecmis_yol, encoding="utf-8")) if os.path.exists(gecmis_yol) else []
-    gecmis = [g for g in gecmis if g["tarih"] != bugun]
+    # Hesap metrikleri ("dun") bir önceki güne ait; satır o günün tarihiyle yazılır.
+    # Takipçi sayısı ölçüm anındadır (normalde 00:40, yani günün bitişi).
+    veri_gunu = (dt.datetime.now(TR).date() - dt.timedelta(days=1)).isoformat()
+    gecmis = [g for g in gecmis if g["tarih"] != veri_gunu]
     gecmis.append({
-        "tarih": bugun,
+        "tarih": veri_gunu,
+        "olcum": dt.datetime.now(TR).isoformat(timespec="minutes"),
         "ig_takipci": ig_hesap.get("followers_count"),
         "fb_takipci": fb_hesap.get("followers_count"),
         "ig_erisim": sayi(ig_hesap.get("dun", {}).get("reach")),
@@ -237,6 +316,7 @@ def main():
 
     rapor = {
         "guncelleme": dt.datetime.now(TR).isoformat(timespec="minutes"),
+        "veri_gunu": veri_gunu,
         "hatalar": hatalar,
         "instagram": ig_hesap,
         "facebook": fb_hesap,

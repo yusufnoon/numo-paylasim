@@ -1,5 +1,6 @@
 {
  "guncelleme": "2026-12-01T13:09+03:00",
+ "veri_gunu": "2026-11-30",
  "hatalar": [],
  "instagram": {
   "id": "17841447025057741",
@@ -54,7 +55,10 @@
    "etkilesim_orani": null,
    "kaydetme_orani": null,
    "paylasma_orani": null,
-   "saat_dilimi": "Öğle (12:30)"
+   "saat_dilimi": "Öğle (12:30)",
+   "sure_sn": 12.0,
+   "tamamlama_orani": null,
+   "guvenilir": false
   },
   {
    "platform": "instagram",
@@ -78,7 +82,8 @@
    "etkilesim_orani": null,
    "kaydetme_orani": null,
    "paylasma_orani": null,
-   "saat_dilimi": "Akşam (20:30)"
+   "saat_dilimi": "Akşam (20:30)",
+   "guvenilir": false
   },
   {
    "platform": "instagram",
@@ -102,7 +107,10 @@
    "etkilesim_orani": 2.78,
    "kaydetme_orani": 0.0,
    "paylasma_orani": 0.0,
-   "saat_dilimi": "Akşam (20:30)"
+   "saat_dilimi": "Akşam (20:30)",
+   "sure_sn": null,
+   "tamamlama_orani": null,
+   "guvenilir": false
   }
  ],
  "kirilim": {
@@ -112,6 +120,9 @@
     "ort_erisim": 36,
     "ort_izlenme": 66,
     "ort_etkilesim_orani": 2.78,
+    "ort_tamamlama_orani": null,
+    "ort_kaydetme_orani": 0.0,
+    "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
     "toplam_paylasma": 0
    }
@@ -122,6 +133,9 @@
     "ort_erisim": 54,
     "ort_izlenme": 100,
     "ort_etkilesim_orani": 2.78,
+    "ort_tamamlama_orani": null,
+    "ort_kaydetme_orani": 0.0,
+    "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
     "toplam_paylasma": 0
    },
@@ -130,6 +144,9 @@
     "ort_erisim": 0,
     "ort_izlenme": 0,
     "ort_etkilesim_orani": null,
+    "ort_tamamlama_orani": null,
+    "ort_kaydetme_orani": null,
+    "ort_paylasma_orani": null,
     "toplam_kaydetme": 0,
     "toplam_paylasma": 0
    }
@@ -140,6 +157,9 @@
     "ort_erisim": 0,
     "ort_izlenme": 60,
     "ort_etkilesim_orani": null,
+    "ort_tamamlama_orani": null,
+    "ort_kaydetme_orani": null,
+    "ort_paylasma_orani": null,
     "toplam_kaydetme": 0,
     "toplam_paylasma": 0
    },
@@ -148,6 +168,9 @@
     "ort_erisim": 54,
     "ort_izlenme": 70,
     "ort_etkilesim_orani": 2.78,
+    "ort_tamamlama_orani": null,
+    "ort_kaydetme_orani": 0.0,
+    "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
     "toplam_paylasma": 0
    }
