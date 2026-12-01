@@ -9,6 +9,12 @@ Amaç: Numo'ya yeni takipçi getirecek, merak uyandıran, kancalı kısa videola
 - Görsel dil: koyu zemin #0D0F16, altın #E2C687, krem #F4EADC, başlıklar Playfair Display, metin Inter.
 - Güvenli alan (1080x1920): üstten 210px, alttan 360px, sağdan 150px boş kalır.
 
+## Formatlar (dönüşümlü kullan, aynı görünüm üst üste gelmesin)
+- Koyu zemin + altın (uyum.py, siralama.py): hesap + liste, geri sayım sıralaması.
+- Kâğıt-kalem (isler/yil-2026.py, ornek/kagit.py): krem çizgili kâğıt, mavi mürekkep el yazısı yazılıyormuş gibi açılır, üstte TikTok tarzı beyaz yazı kutuları. Gerçek çekime en yakın görünüm; klişe kaçmasın diye bunu sık kullan.
+- Kapak için `kapak_sablon` alanıyla kendi kapak şablonunu verebilirsin (örnek: isler/yil-2026-kapak.py).
+- Kanca kuralı: ilk 1 saniyede soru ya da meydan okuma ("2026 sana ne yaptı?", "En inatçı sayı hangisi?"); izleyiciye bir hesap yaptır, sonunda yorum/etiket iste.
+
 ## Yeni taslak video nasıl eklenir
 1. `uretim/ornek/` altındaki `uyum.py` (hesap + liste) veya `siralama.py` (geri sayım) örneğini kopyala: `uretim/isler/<ad>.py`.
    `_base.py` içindeki `an(baslangic, bitis, tur)` animasyon yardımcısını kullan; çıktı dosyası `sys.argv[1]`.
