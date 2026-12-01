@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-01T13:09+03:00",
+ "guncelleme": "2026-12-01T21:01+03:00",
  "veri_gunu": "2026-11-30",
  "hatalar": [],
  "instagram": {
   "id": "17841447025057741",
   "followers_count": 0,
   "follows_count": 0,
-  "media_count": 3,
+  "media_count": 5,
   "username": "numoapp.tr",
   "dun": {
    "reach": 0,
@@ -34,6 +34,62 @@
  "tiktok": null,
  "gonderiler": [
   {
+   "sure_sn": null,
+   "tamamlama_orani": null,
+   "platform": "instagram",
+   "id": "17921728953555689",
+   "plan_id": null,
+   "tur": "Reels",
+   "zaman": "2026-12-01T17:31:08+0000",
+   "link": "https://www.instagram.com/reel/DgahTncxXp3/",
+   "baslik": "Herkesin dert ortağı ama kendi derdini kimseye anlatmayan o arkadaş var ya.",
+   "begeni": 0,
+   "yorum": 0,
+   "reach": 3,
+   "views": 18,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1723,
+   "ig_reels_video_view_total_time": 5171,
+   "etkilesim_orani": 0.0,
+   "kaydetme_orani": 0.0,
+   "paylasma_orani": 0.0,
+   "saat_dilimi": "Akşam (20:30)",
+   "guvenilir": false
+  },
+  {
+   "sure_sn": 7.0,
+   "tamamlama_orani": 15.5,
+   "platform": "instagram",
+   "id": "18196043371418802",
+   "plan_id": "2026-12-01-1730-harf-ajss",
+   "tur": "Reels",
+   "zaman": "2026-12-01T14:30:25+0000",
+   "link": "https://www.instagram.com/reel/DgaMpl1pafI/",
+   "baslik": "\"Bir bakalım\" demez, çoktan başlamıştır.",
+   "begeni": 0,
+   "yorum": 0,
+   "reach": 75,
+   "views": 74,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 1086,
+   "ig_reels_video_view_total_time": 79312,
+   "etkilesim_orani": 0.0,
+   "kaydetme_orani": 0.0,
+   "paylasma_orani": 0.0,
+   "saat_dilimi": "Akşamüstü (17:30)",
+   "guvenilir": false
+  },
+  {
+   "sure_sn": 12.0,
+   "tamamlama_orani": 25.5,
    "platform": "instagram",
    "id": "18116979359177636",
    "plan_id": "2026-12-01-1230-reels-3",
@@ -43,21 +99,19 @@
    "baslik": "Grubun en komiği o. Moralinin bozuk olduğunu ise kimse anlamıyor.",
    "begeni": 0,
    "yorum": 0,
-   "reach": 0,
-   "views": 60,
+   "reach": 125,
+   "views": 129,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0,
-   "ig_reels_video_view_total_time": 0,
-   "etkilesim_orani": null,
-   "kaydetme_orani": null,
-   "paylasma_orani": null,
+   "ig_reels_avg_watch_time": 3055,
+   "ig_reels_video_view_total_time": 375849,
+   "etkilesim_orani": 0.0,
+   "kaydetme_orani": 0.0,
+   "paylasma_orani": 0.0,
    "saat_dilimi": "Öğle (12:30)",
-   "sure_sn": 12.0,
-   "tamamlama_orani": null,
    "guvenilir": false
   },
   {
@@ -86,6 +140,8 @@
    "guvenilir": false
   },
   {
+   "sure_sn": null,
+   "tamamlama_orani": null,
    "platform": "instagram",
    "id": "17990603477889510",
    "plan_id": null,
@@ -108,19 +164,17 @@
    "kaydetme_orani": 0.0,
    "paylasma_orani": 0.0,
    "saat_dilimi": "Akşam (20:30)",
-   "sure_sn": null,
-   "tamamlama_orani": null,
    "guvenilir": false
   }
  ],
  "kirilim": {
   "platform": {
    "instagram": {
-    "adet": 3,
-    "ort_erisim": 36,
-    "ort_izlenme": 66,
-    "ort_etkilesim_orani": 2.78,
-    "ort_tamamlama_orani": null,
+    "adet": 5,
+    "ort_erisim": 62,
+    "ort_izlenme": 72,
+    "ort_etkilesim_orani": 0.69,
+    "ort_tamamlama_orani": 20.5,
     "ort_kaydetme_orani": 0.0,
     "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
@@ -129,11 +183,11 @@
   },
   "tur": {
    "Reels": {
-    "adet": 2,
-    "ort_erisim": 54,
-    "ort_izlenme": 100,
-    "ort_etkilesim_orani": 2.78,
-    "ort_tamamlama_orani": null,
+    "adet": 4,
+    "ort_erisim": 78,
+    "ort_izlenme": 90,
+    "ort_etkilesim_orani": 0.69,
+    "ort_tamamlama_orani": 20.5,
     "ort_kaydetme_orani": 0.0,
     "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
@@ -152,23 +206,34 @@
    }
   },
   "saat_dilimi": {
-   "Öğle (12:30)": {
-    "adet": 1,
-    "ort_erisim": 0,
-    "ort_izlenme": 60,
-    "ort_etkilesim_orani": null,
+   "Akşam (20:30)": {
+    "adet": 3,
+    "ort_erisim": 37,
+    "ort_izlenme": 52,
+    "ort_etkilesim_orani": 1.39,
     "ort_tamamlama_orani": null,
-    "ort_kaydetme_orani": null,
-    "ort_paylasma_orani": null,
+    "ort_kaydetme_orani": 0.0,
+    "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
     "toplam_paylasma": 0
    },
-   "Akşam (20:30)": {
-    "adet": 2,
-    "ort_erisim": 54,
-    "ort_izlenme": 70,
-    "ort_etkilesim_orani": 2.78,
-    "ort_tamamlama_orani": null,
+   "Akşamüstü (17:30)": {
+    "adet": 1,
+    "ort_erisim": 75,
+    "ort_izlenme": 74,
+    "ort_etkilesim_orani": 0.0,
+    "ort_tamamlama_orani": 15.5,
+    "ort_kaydetme_orani": 0.0,
+    "ort_paylasma_orani": 0.0,
+    "toplam_kaydetme": 0,
+    "toplam_paylasma": 0
+   },
+   "Öğle (12:30)": {
+    "adet": 1,
+    "ort_erisim": 125,
+    "ort_izlenme": 129,
+    "ort_etkilesim_orani": 0.0,
+    "ort_tamamlama_orani": 25.5,
     "ort_kaydetme_orani": 0.0,
     "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
@@ -177,6 +242,9 @@
   }
  },
  "en_iyi": [
-  "17990603477889510"
+  "17990603477889510",
+  "18116979359177636",
+  "18196043371418802",
+  "17921728953555689"
  ]
 }
