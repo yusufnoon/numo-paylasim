@@ -154,7 +154,7 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "kismen",
+   "durum": "paylasildi",
    "sonuc": {
     "instagram": {
      "deneme": 1,
@@ -162,6 +162,13 @@
      "link": "https://www.instagram.com/reel/Dgau-20KaII/",
      "durum": "tamam",
      "zaman": "2026-12-01T22:30:42+03:00"
+    },
+    "facebook": {
+     "deneme": 1,
+     "id": "2165521494064367",
+     "link": "https://www.facebook.com/2165521494064367",
+     "durum": "tamam",
+     "zaman": "2026-12-01T22:30:47+03:00"
     }
    },
    "kapak": "30-11/kapak-hz.jpg"
