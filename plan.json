@@ -168,23 +168,6 @@
    "kapak": "02-12/kapak-1.jpg"
   },
   {
-   "id": "2026-12-03-0930-trend-uyum",
-   "zaman": "2026-12-03T09:30",
-   "tur": "reels",
-   "medya": [
-    "03-12/trend-uyum.mp4"
-   ],
-   "metin": "3 Aralık geldi, kazaklar el değiştiriyor.\nİkinizin doğum gününü topla, tek haneye indir. Sonucu yorumlara yaz, onu da etiketle.\n\n#numeroloji #3aralık #sevgili #numo",
-   "platformlar": [
-    "instagram",
-    "facebook"
-   ],
-   "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
-   "kapak": "03-12/kapak-trend-uyum.jpg"
-  },
-  {
    "id": "2026-12-03-1230-reels-6",
    "zaman": "2026-12-03T12:30",
    "tur": "reels",
@@ -452,6 +435,23 @@
    "durum": "bekliyor",
    "sonuc": {},
    "kapak": "06-12/kapak-bkt.jpg"
+  },
+  {
+   "id": "2026-12-07-1230-trend-uyum",
+   "zaman": "2026-12-07T12:30",
+   "tur": "reels",
+   "medya": [
+    "07-12/trend-uyum.mp4"
+   ],
+   "metin": "Sevgilin, en yakın arkadaşın, annen… Kim olursa.\nİkinizin doğum gününü topla, tek haneye indir. Sonucu yorumlara yaz, onu da etiketle.\n\n#numeroloji #sevgili #uyum #numo",
+   "platformlar": [
+    "instagram",
+    "facebook"
+   ],
+   "onay": true,
+   "durum": "bekliyor",
+   "sonuc": {},
+   "kapak": "07-12/kapak-trend-uyum.jpg"
   }
  ]
 }

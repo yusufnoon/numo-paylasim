@@ -5,8 +5,8 @@ rows = [("1","Kumanda kavgası hiç bitmez."),("2","Birbirinizi bakıştan anlar
 ("7","Az konuşur, çok anlaşırsınız."),("8","Birlikte iş kursanız yürür."),("9","Herkes derdini size anlatır.")]
 h = HEAD
 # scene 1: hook 0-3.2
-h += f'<span class="a" style="position:absolute;top:330px;left:96px;padding:14px 30px;border:2px solid #C5A15F;border-radius:60px;font-size:38px;color:#E2C687;{an(0.1,3.1)}">3 Aralık</span>'
-h += f'<div class="a serif" style="position:absolute;top:470px;left:96px;right:150px;font-size:104px;line-height:1.08;font-weight:600;{an(0.25,3.1)}">Kazağını vereceğin kişiyle <i class="gold" style="font-weight:500">uyumun kaç?</i></div>'
+h += f'<span class="a" style="position:absolute;top:330px;left:96px;padding:14px 30px;border:2px solid #C5A15F;border-radius:60px;font-size:38px;color:#E2C687;{an(0.1,3.1)}">10 saniye sürüyor</span>'
+h += f'<div class="a serif" style="position:absolute;top:470px;left:96px;right:150px;font-size:104px;line-height:1.08;font-weight:600;{an(0.25,3.1)}">Sevgilinle <i class="gold" style="font-weight:500">uyumun kaç?</i></div>'
 # scene 2: calc 3.3-6.9
 h += f'<div class="a" style="position:absolute;top:400px;left:96px;right:150px;font-size:50px;line-height:1.3;font-weight:500;{an(3.3,6.9)}">İkinizin doğum gününü topla.</div>'
 calc = [("14 + 23 = 37",3.9),("3 + 7 = 10",4.8),("1 + 0 = 1",5.7)]

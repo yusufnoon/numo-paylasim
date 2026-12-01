@@ -1,3 +1,14 @@
-{"ad": "trend-uyum", "baslik": "Kazak uyumu (3 Aralık)", "sablon": "uretim/isler/trend-uyum.py", "sure": 14, "muzik": "sabah",
- "kapak": {"ust": "3 Aralık · doğum günlerinizi toplayın", "buyuk": "?", "size": 760, "baslik": "Uyumunuz <i>kaç?</i>"},
- "metin": "3 Aralık geldi, kazaklar el değiştiriyor.\nİkinizin doğum gününü topla, tek haneye indir. Sonucu yorumlara yaz, onu da etiketle.\n\n#numeroloji #3aralık #sevgili #numo"}
+{
+ "ad": "trend-uyum",
+ "baslik": "Sevgilinle uyumun kaç",
+ "sablon": "uretim/isler/trend-uyum.py",
+ "sure": 14,
+ "muzik": "sabah",
+ "kapak": {
+  "ust": "İkinizin doğum gününü toplayın",
+  "buyuk": "?",
+  "size": 760,
+  "baslik": "Uyumunuz <i>kaç?</i>"
+ },
+ "metin": "Sevgilin, en yakın arkadaşın, annen… Kim olursa.\nİkinizin doğum gününü topla, tek haneye indir. Sonucu yorumlara yaz, onu da etiketle.\n\n#numeroloji #sevgili #uyum #numo"
+}
