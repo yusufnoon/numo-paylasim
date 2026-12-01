@@ -154,8 +154,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "18017841581985706",
+     "link": "https://www.instagram.com/reel/Dgau-20KaII/",
+     "durum": "tamam",
+     "zaman": "2026-12-01T22:30:42+03:00"
+    }
+   },
    "kapak": "30-11/kapak-hz.jpg"
   },
   {
