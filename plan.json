@@ -109,8 +109,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "18112065233565911",
+     "link": "https://www.instagram.com/reel/DgaoWl-h9uU/",
+     "durum": "tamam",
+     "zaman": "2026-12-01T21:32:39+03:00"
+    }
+   },
    "kapak": "01-12/kapak-yil-2026.jpg"
   },
   {
