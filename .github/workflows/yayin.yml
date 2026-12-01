@@ -1,13 +1,10 @@
 name: Paylaşım
 
-# Yalnızca üç paylaşım saatinde çalışır (İstanbul 12:30, 17:30, 20:30).
-# Cron ~18 dk önce tetiklenir, betik gönderinin saatini bekleyip tam zamanında paylaşır.
+# GitHub zamanlayıcısı saatlerce gecikebildiği için 15 dakikada bir yoklar.
+# Betik yalnızca saati yaklaşan onaylı gönderiyi alır, tam zamanında paylaşır.
 on:
   schedule:
-    - cron: "12 9 * * *"
-    - cron: "12 14 * * *"
-    - cron: "12 17 * * *"
-    - cron: "12 19 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       mod:
@@ -30,6 +27,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # sıradaki çalışma her zaman en güncel planı görsün (çift paylaşım olmasın)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -46,7 +45,7 @@ jobs:
           if [ "$MOD" = "kontrol" ]; then python scripts/yayinla.py --kontrol
           elif [ "$MOD" = "kuru" ]; then python scripts/yayinla.py --kuru --bekle 1440
           elif [ "$MOD" = "paylas" ]; then python scripts/yayinla.py
-          else python scripts/yayinla.py --bekle 45
+          else python scripts/yayinla.py --bekle 20
           fi
       - name: Hata bildirimi
         if: failure() && github.event_name == 'schedule'

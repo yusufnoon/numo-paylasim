@@ -21,7 +21,7 @@ import meta  # noqa: E402
 
 TR = dt.timezone(dt.timedelta(hours=3))
 PLAN = os.path.join(os.path.dirname(__file__), "..", "plan.json")
-GEC_KALMA_SINIRI = dt.timedelta(hours=6)
+GEC_KALMA_SINIRI = dt.timedelta(hours=3)
 
 
 def simdi():
