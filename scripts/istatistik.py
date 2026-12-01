@@ -245,7 +245,7 @@ def main():
         "kirilim": kirilim,
         "en_iyi": en_iyi,
     }
-    for yol, veri in ((os.path.join(CIKTI, "veri", f"{bugun}.json"), rapor), (os.path.join(CIKTI, "son.json"), rapor), (gecmis_yol, gecmis)):
+    for yol, veri in ((os.path.join(CIKTI, "veri", f"{bugun}.json"), rapor), (os.path.join(CIKTI, "son.json"), rapor), (os.path.join(CIKTI, "veri", "son.json"), rapor), (gecmis_yol, gecmis)):
         with open(yol, "w", encoding="utf-8") as f:
             json.dump(veri, f, ensure_ascii=False, indent=1)
     print(f"{len(gonderiler)} gönderi işlendi. Hatalar: {hatalar or 'yok'}")

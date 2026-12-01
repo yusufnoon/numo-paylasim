@@ -2,6 +2,9 @@
 
 Amaç: Numo'ya yeni takipçi getirecek, merak uyandıran, kancalı kısa videolar. İzleyiciye bir hesap yaptırmak, yorum yazdırmak, birini etiketletmek.
 
+## Veri
+- Kendi istatistiklerimiz: `docs/istatistik/son.json` (son gece), `docs/istatistik/gecmis.json` (günlük seri), `docs/istatistik/veri/<tarih>.json`. Panel: https://yusufnoon.github.io/numo-paylasim/istatistik/
+
 ## Kurallar
 - Fal, kader, gelecek, kehanet dili YOK. Kişilik, ilişki, arkadaşlık, eğlence dili VAR.
 - Yapay zekâdan hiç söz edilmez. Metinler insan ağzından, kısa, gündelik Türkçe.
