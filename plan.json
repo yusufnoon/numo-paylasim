@@ -36,9 +36,9 @@
   {
    "id": "2026-12-01-1730-harf-ajss",
    "zaman": "2026-12-01T17:30",
-   "tur": "gorsel",
+   "tur": "reels",
    "medya": [
-    "01-12/harf-ajss.jpg"
+    "01-12/harf-ajss.mp4"
    ],
    "metin": "\"Bir bakalım\" demez, çoktan başlamıştır.\nAdı A, J, S ya da Ş ile başlayan birine sorsan, planı yapmadan bileti almıştır.\n\n#numeroloji #isim #numo",
    "platformlar": [
@@ -47,7 +47,8 @@
    ],
    "onay": true,
    "durum": "bekliyor",
-   "sonuc": {}
+   "sonuc": {},
+   "kapak": "01-12/kapak-harf-ajss.jpg"
   },
   {
    "id": "2026-12-01-reels-7",
@@ -103,9 +104,9 @@
   {
    "id": "2026-12-02-1730-harf-bkt",
    "zaman": "2026-12-02T17:30",
-   "tur": "gorsel",
+   "tur": "reels",
    "medya": [
-    "02-12/harf-bkt.jpg"
+    "02-12/harf-bkt.mp4"
    ],
    "metin": "Odaya girer girmez kimin kime küs olduğunu anlar. Kimse bir şey söylemeden.\nAdı B, K ya da T ile başlıyorsa bu yeteneği tanıyorsun.\n\n#numeroloji #isim #numo",
    "platformlar": [
@@ -114,7 +115,8 @@
    ],
    "onay": true,
    "durum": "bekliyor",
-   "sonuc": {}
+   "sonuc": {},
+   "kapak": "02-12/kapak-harf-bkt.jpg"
   },
   {
    "id": "2026-12-02-2230-reels-1",
@@ -153,9 +155,9 @@
   {
    "id": "2026-12-03-1730-harf-cclu",
    "zaman": "2026-12-03T17:30",
-   "tur": "gorsel",
+   "tur": "reels",
    "medya": [
-    "03-12/harf-cclu.jpg"
+    "03-12/harf-cclu.mp4"
    ],
    "metin": "Asansörde bile sohbet açar, bir saat sonra karşısındakinin bütün hayatını bilir.\nAdı C, Ç, L, U ya da Ü ile başlayanlar, kabul edin.\n\n#numeroloji #isim #numo",
    "platformlar": [
@@ -164,7 +166,8 @@
    ],
    "onay": true,
    "durum": "bekliyor",
-   "sonuc": {}
+   "sonuc": {},
+   "kapak": "03-12/kapak-harf-cclu.jpg"
   },
   {
    "id": "2026-12-03-sohbet",
@@ -219,9 +222,9 @@
   {
    "id": "2026-12-04-1730-harf-en",
    "zaman": "2026-12-04T17:30",
-   "tur": "gorsel",
+   "tur": "reels",
    "medya": [
-    "04-12/harf-en.jpg"
+    "04-12/harf-en.mp4"
    ],
    "metin": "Aynı restorana ikinci kez gitmek ona ceza gibi gelir.\nAdı E ya da N ile başlayan bir arkadaşın varsa bu akşam yeri o seçsin.\n\n#numeroloji #isim #numo",
    "platformlar": [
@@ -230,7 +233,8 @@
    ],
    "onay": true,
    "durum": "bekliyor",
-   "sonuc": {}
+   "sonuc": {},
+   "kapak": "04-12/kapak-harf-en.jpg"
   },
   {
    "id": "2026-12-04-2230-reels-iir",
@@ -269,9 +273,9 @@
   {
    "id": "2026-12-05-1730-harf-foo",
    "zaman": "2026-12-05T17:30",
-   "tur": "gorsel",
+   "tur": "reels",
    "medya": [
-    "05-12/harf-foo.jpg"
+    "05-12/harf-foo.mp4"
    ],
    "metin": "\"Ben iyiyim\" der. Önce herkesin eve vardığını öğrenir, sonra uyur.\nAdı F, O ya da Ö ile başlayan birine bugün sen yaz.\n\n#numeroloji #isim #numo",
    "platformlar": [
@@ -280,7 +284,8 @@
    ],
    "onay": true,
    "durum": "bekliyor",
-   "sonuc": {}
+   "sonuc": {},
+   "kapak": "05-12/kapak-harf-foo.jpg"
   },
   {
    "id": "2026-12-05-tatil",
@@ -335,9 +340,9 @@
   {
    "id": "2026-12-06-1730-harf-hz",
    "zaman": "2026-12-06T17:30",
-   "tur": "gorsel",
+   "tur": "reels",
    "medya": [
-    "06-12/harf-hz.jpg"
+    "06-12/harf-hz.mp4"
    ],
    "metin": "\"Küçük bir fikrim var\" diye başlar, üç ay sonra şirket kurulmuştur.\nAdı H ya da Z ile başlıyorsa bunu zaten yaşamışsındır.\n\n#numeroloji #isim #numo",
    "platformlar": [
@@ -346,7 +351,8 @@
    ],
    "onay": true,
    "durum": "bekliyor",
-   "sonuc": {}
+   "sonuc": {},
+   "kapak": "06-12/kapak-harf-hz.jpg"
   },
   {
    "id": "2026-12-06-liste",
