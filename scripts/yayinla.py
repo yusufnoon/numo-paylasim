@@ -37,9 +37,32 @@ def oku():
         return json.load(f)
 
 
-def kaydet(plan, mesaj):
+def guncel_cek():
+    """Depodaki en güncel planı çeker (iş saatlerce beklerken plan değişmiş olabilir)."""
+    if os.environ.get("GIT_PUSH") == "1":
+        subprocess.run(["git", "checkout", "-q", "--", "plan.json"], check=False)
+        subprocess.run(["git", "pull", "-q", "--rebase"], check=False)
+
+
+def taze(p):
+    """Gönderinin depodaki güncel hâli (yoksa None)."""
+    guncel_cek()
+    return next((x for x in oku()["gonderiler"] if x["id"] == p["id"]), None)
+
+
+def kaydet(plan, mesaj, p=None):
+    # Bellekteki planın tamamını yazmak, iş beklerken başkalarının yaptığı düzenlemeleri geri alır.
+    # Bu yüzden yalnızca bu gönderinin durumu en güncel plana işlenir.
+    if p is not None and os.environ.get("GIT_PUSH") == "1":
+        guncel_cek()
+        plan = oku()
+        for x in plan["gonderiler"]:
+            if x["id"] == p["id"]:
+                for alan in ("durum", "sonuc", "not"):
+                    if alan in p:
+                        x[alan] = p[alan]
     with open(PLAN, "w", encoding="utf-8") as f:
-        json.dump(plan, f, ensure_ascii=False, indent=2)
+        json.dump(plan, f, ensure_ascii=False, indent=1)
         f.write("\n")
     if os.environ.get("GIT_PUSH") == "1":
         subprocess.run(["git", "add", "plan.json"], check=True)
@@ -166,7 +189,7 @@ def main():
             if p["durum"] == "bekliyor":
                 p["durum"] = "kacirildi"
                 p["not"] = f"{an:%d.%m %H:%M} itibarıyla {GEC_KALMA_SINIRI} gecikti, otomatik paylaşılmadı."
-                kaydet(plan, f"kaçırıldı: {p['id']}")
+                kaydet(plan, f"kaçırıldı: {p['id']}", p)
             continue
         print(f"→ {p['id']} ({p['zaman']}, {p['tur']})")
         if a.kuru:
@@ -175,6 +198,13 @@ def main():
         if bekleme > 0:
             print(f"   {int(bekleme)} sn bekleniyor")
             time.sleep(bekleme)
+        # Beklerken gönderi değiştirilmiş, onayı kaldırılmış ya da başka bir iş paylaşmış olabilir.
+        if os.environ.get("GIT_PUSH") == "1":
+            yeni = taze(p)
+            if not yeni or not yeni.get("onay") or yeni.get("durum") not in ("bekliyor", "kismen") or zaman(yeni) > sinir:
+                print("   plan değişmiş, atlanıyor")
+                continue
+            p = yeni
         for plt in p.get("platformlar", []):
             s = p.setdefault("sonuc", {}).setdefault(plt, {})
             if s.get("durum") == "tamam" or s.get("deneme", 0) >= 2:
@@ -192,7 +222,7 @@ def main():
             p["durum"] = "paylasildi" if all(d == "tamam" for d in durumlar) else (
                 "kismen" if any(d == "tamam" for d in durumlar) else
                 ("hata" if all(p["sonuc"].get(x, {}).get("deneme", 0) >= 2 for x in p["platformlar"]) else "bekliyor"))
-            kaydet(plan, f"{plt} {s['durum']}: {p['id']}")
+            kaydet(plan, f"{plt} {s['durum']}: {p['id']}", p)
     return 1 if hata_var else 0
 
 
