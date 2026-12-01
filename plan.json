@@ -90,11 +90,13 @@
     },
     "facebook": {
      "deneme": 1,
+     "id": "1459472485843365",
+     "link": "https://www.facebook.com/1459472485843365",
      "durum": "tamam",
-     "not": "Kayıt GitHub'a yazılamadı; Facebook'ta paylaşılmış olmalı ama doğrulanamadı. Tekrar paylaşılmasın diye tamam işaretlendi."
+     "zaman": "2026-12-01T20:31+03:00"
     }
    },
-   "not": "Paylaşan iş eski kodla çalıştığı için durumu kaydedemedi (girinti çakışması). 1 Ara 21:05'te elle işlendi."
+   "not": "Paylaşan iş eski kodla çalıştığı için durumu kaydedemedi (girinti çakışması); 1 Ara 21:05'te elle işlendi, kimlikler iş kaydından alındı."
   },
   {
    "id": "2026-12-01-2130-yil-2026",
@@ -126,7 +128,18 @@
      "zaman": "2026-12-01T21:32:46+03:00"
     }
    },
-   "kapak": "01-12/kapak-yil-2026.jpg"
+   "kapak": "01-12/kapak-yil-2026.jpg",
+   "yinelenen": {
+    "instagram": {
+     "link": "https://www.instagram.com/reel/DgaoHKqBByQ/",
+     "zaman": "2026-12-01T21:30+03:00"
+    },
+    "facebook": {
+     "id": "1622818685698427",
+     "link": "https://www.facebook.com/1622818685698427"
+    }
+   },
+   "not": "İki kez paylaşıldı: eski kodla çalışan iş 21:30'da paylaşıp kaydedemedi, ardından sıradaki iş yeniden paylaştı. Fazladan kopya 'yinelenen' altında; uygulamadan silinmeli (Instagram API silmeye izin vermiyor)."
   },
   {
    "id": "2026-11-30-2230-reels-hz",
