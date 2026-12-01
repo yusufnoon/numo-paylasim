@@ -79,8 +79,22 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {}
+   "durum": "paylasildi",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "17921728953555689",
+     "link": "https://www.instagram.com/reel/DgahTncxXp3/",
+     "durum": "tamam",
+     "zaman": "2026-12-01T20:31:08+03:00"
+    },
+    "facebook": {
+     "deneme": 1,
+     "durum": "tamam",
+     "not": "Kayıt GitHub'a yazılamadı; Facebook'ta paylaşılmış olmalı ama doğrulanamadı. Tekrar paylaşılmasın diye tamam işaretlendi."
+    }
+   },
+   "not": "Paylaşan iş eski kodla çalıştığı için durumu kaydedemedi (girinti çakışması). 1 Ara 21:05'te elle işlendi."
   },
   {
    "id": "2026-12-01-2130-yil-2026",
