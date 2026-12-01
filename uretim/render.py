@@ -16,7 +16,7 @@ def sade_html(src):
     body = body.replace("{{accent}}", "#E2C687")
     for k, v in LOGO.items():
         body = body.replace(f"/_blob/{k}", (KOK / "logo" / v).as_uri())
-    fonts = "".join(f'<link rel="stylesheet" href="{(KOK / "fonts" / c).as_uri()}">' for c in ["500.css", "600.css", "500-italic.css", "600-italic.css"])
+    fonts = "".join(f'<link rel="stylesheet" href="{(KOK / "fonts" / c).as_uri()}">' for c in sorted(x.name for x in (KOK / "fonts").glob("*.css")))
     return f'<!doctype html><html lang="tr"><head><meta charset="utf-8">{fonts}{helmet}</head><body>{body}</body></html>'
 
 def main():

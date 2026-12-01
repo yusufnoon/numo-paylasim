@@ -12,6 +12,10 @@ on:
         default: kontrol
         type: choice
         options: [kontrol, kuru, paylas, zamanla]
+      bekle:
+        description: "zamanla modunda kaç dakika ilerisine kadar bekleyip paylaşsın"
+        default: "25"
+        type: string
 
 permissions:
   contents: write
@@ -24,7 +28,7 @@ concurrency:
 jobs:
   paylas:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,7 +49,7 @@ jobs:
           if [ "$MOD" = "kontrol" ]; then python scripts/yayinla.py --kontrol
           elif [ "$MOD" = "kuru" ]; then python scripts/yayinla.py --kuru --bekle 1440
           elif [ "$MOD" = "paylas" ]; then python scripts/yayinla.py
-          elif [ "$MOD" = "zamanla" ]; then python scripts/yayinla.py --bekle 25
+          elif [ "$MOD" = "zamanla" ]; then python scripts/yayinla.py --bekle "${{ github.event.inputs.bekle || 25 }}"
           else python scripts/yayinla.py --bekle 20
           fi
       - name: Hata bildirimi
