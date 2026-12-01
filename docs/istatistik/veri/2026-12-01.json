@@ -1,0 +1,159 @@
+{
+ "guncelleme": "2026-12-01T13:09+03:00",
+ "hatalar": [],
+ "instagram": {
+  "id": "17841447025057741",
+  "followers_count": 0,
+  "follows_count": 0,
+  "media_count": 3,
+  "username": "numoapp.tr",
+  "dun": {
+   "reach": 0,
+   "views": 0,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "profile_views": 0,
+   "website_clicks": 0
+  }
+ },
+ "facebook": {
+  "name": "Numo",
+  "followers_count": 0,
+  "fan_count": 0,
+  "id": "1177751438765971",
+  "dun": {
+   "page_views_total": 0,
+   "page_post_engagements": 0
+  }
+ },
+ "tiktok": null,
+ "gonderiler": [
+  {
+   "platform": "instagram",
+   "id": "18116979359177636",
+   "plan_id": "2026-12-01-1230-reels-3",
+   "tur": "Reels",
+   "zaman": "2026-12-01T09:30:36+0000",
+   "link": "https://www.instagram.com/reel/DgZqUNcBt2B/",
+   "baslik": "Grubun en komiği o. Moralinin bozuk olduğunu ise kimse anlamıyor.",
+   "begeni": 0,
+   "yorum": 0,
+   "reach": 0,
+   "views": 60,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0,
+   "etkilesim_orani": null,
+   "kaydetme_orani": null,
+   "paylasma_orani": null,
+   "saat_dilimi": "Öğle (12:30)"
+  },
+  {
+   "platform": "instagram",
+   "id": "18149783635591092",
+   "plan_id": null,
+   "tur": "Kaydırmalı",
+   "zaman": "2026-11-30T17:30:08+0000",
+   "link": "https://www.instagram.com/p/DgX8dZ9AZWV/",
+   "baslik": "Ayın 7'sinde, 16'sında ya da 25'inde doğan birini tanıyorsan, bu ona.",
+   "begeni": 0,
+   "yorum": 0,
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "profile_visits": 0,
+   "follows": 0,
+   "etkilesim_orani": null,
+   "kaydetme_orani": null,
+   "paylasma_orani": null,
+   "saat_dilimi": "Akşam (20:30)"
+  },
+  {
+   "platform": "instagram",
+   "id": "17990603477889510",
+   "plan_id": null,
+   "tur": "Reels",
+   "zaman": "2026-11-29T16:36:04+0000",
+   "link": "https://www.instagram.com/reel/DgVRbAMD2Zq/",
+   "baslik": "Videoyu durdurmadan kendi gününü yakalayabilen var mı?",
+   "begeni": 2,
+   "yorum": 1,
+   "reach": 108,
+   "views": 139,
+   "likes": 2,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 5406,
+   "ig_reels_video_view_total_time": 616335,
+   "etkilesim_orani": 2.78,
+   "kaydetme_orani": 0.0,
+   "paylasma_orani": 0.0,
+   "saat_dilimi": "Akşam (20:30)"
+  }
+ ],
+ "kirilim": {
+  "platform": {
+   "instagram": {
+    "adet": 3,
+    "ort_erisim": 36,
+    "ort_izlenme": 66,
+    "ort_etkilesim_orani": 2.78,
+    "toplam_kaydetme": 0,
+    "toplam_paylasma": 0
+   }
+  },
+  "tur": {
+   "Reels": {
+    "adet": 2,
+    "ort_erisim": 54,
+    "ort_izlenme": 100,
+    "ort_etkilesim_orani": 2.78,
+    "toplam_kaydetme": 0,
+    "toplam_paylasma": 0
+   },
+   "Kaydırmalı": {
+    "adet": 1,
+    "ort_erisim": 0,
+    "ort_izlenme": 0,
+    "ort_etkilesim_orani": null,
+    "toplam_kaydetme": 0,
+    "toplam_paylasma": 0
+   }
+  },
+  "saat_dilimi": {
+   "Öğle (12:30)": {
+    "adet": 1,
+    "ort_erisim": 0,
+    "ort_izlenme": 60,
+    "ort_etkilesim_orani": null,
+    "toplam_kaydetme": 0,
+    "toplam_paylasma": 0
+   },
+   "Akşam (20:30)": {
+    "adet": 2,
+    "ort_erisim": 54,
+    "ort_izlenme": 70,
+    "ort_etkilesim_orani": 2.78,
+    "toplam_kaydetme": 0,
+    "toplam_paylasma": 0
+   }
+  }
+ },
+ "en_iyi": [
+  "17990603477889510"
+ ]
+}
