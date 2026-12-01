@@ -11,7 +11,7 @@ on:
         description: "kontrol = yalnızca bağlantıyı dene, kuru = ne paylaşılacağını göster, paylas = zamanı gelmişleri paylaş"
         default: kontrol
         type: choice
-        options: [kontrol, kuru, paylas]
+        options: [kontrol, kuru, paylas, zamanla]
 
 permissions:
   contents: write
@@ -45,10 +45,11 @@ jobs:
           if [ "$MOD" = "kontrol" ]; then python scripts/yayinla.py --kontrol
           elif [ "$MOD" = "kuru" ]; then python scripts/yayinla.py --kuru --bekle 1440
           elif [ "$MOD" = "paylas" ]; then python scripts/yayinla.py
+          elif [ "$MOD" = "zamanla" ]; then python scripts/yayinla.py --bekle 25
           else python scripts/yayinla.py --bekle 20
           fi
       - name: Hata bildirimi
-        if: failure() && github.event_name == 'schedule'
+        if: failure() && (github.event_name == 'schedule' || github.event.inputs.mod == 'zamanla')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
