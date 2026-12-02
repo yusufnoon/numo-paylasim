@@ -22,5 +22,17 @@
   "ig_profil": 0,
   "fb_etkilesim": 0,
   "tiktok_takipci": null
+ },
+ {
+  "tarih": "2026-12-01",
+  "olcum": "2026-12-02T20:00+03:00",
+  "ig_takipci": 2,
+  "fb_takipci": 0,
+  "ig_erisim": 650,
+  "ig_izlenme": 725,
+  "ig_etkilesim": 3,
+  "ig_profil": 6,
+  "fb_etkilesim": 0,
+  "tiktok_takipci": null
  }
 ]
