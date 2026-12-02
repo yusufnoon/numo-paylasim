@@ -218,8 +218,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "18165494776500434",
+     "link": "https://www.instagram.com/reel/DgcxcWuh348/",
+     "durum": "tamam",
+     "zaman": "2026-12-02T17:30:42+03:00"
+    }
+   },
    "kapak": "02-12/kapak-harf-bkt.jpg"
   },
   {
