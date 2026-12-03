@@ -314,7 +314,7 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "kismen",
+   "durum": "paylasildi",
    "sonuc": {
     "instagram": {
      "deneme": 1,
@@ -322,6 +322,13 @@
      "link": "https://www.instagram.com/reel/DgfWS9OBtK4/",
      "durum": "tamam",
      "zaman": "2026-12-03T17:31:16+03:00"
+    },
+    "facebook": {
+     "deneme": 1,
+     "id": "1825357342005758",
+     "link": "https://www.facebook.com/1825357342005758",
+     "durum": "tamam",
+     "zaman": "2026-12-03T17:31:22+03:00"
     }
    },
    "kapak": "03-12/kapak-harf-cclu.jpg"
