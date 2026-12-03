@@ -346,8 +346,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "18656445952000396",
+     "link": "https://www.instagram.com/reel/Dgfq1oQhFmd/",
+     "durum": "tamam",
+     "zaman": "2026-12-03T20:30:46+03:00"
+    }
+   },
    "kapak": "03-12/sohbet-dmv-kapak.jpg",
    "not": "1 Ara: görselden reels'e çevrildi (takipçi 0 iken görsel/kaydırmalı erişim almıyor). Eski görsel: 03-12/sohbet-dmv.jpg"
   },
