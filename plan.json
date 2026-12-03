@@ -379,8 +379,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "18013379042780112",
+     "link": "https://www.instagram.com/reel/Dgf4kjjOwAV/",
+     "durum": "tamam",
+     "zaman": "2026-12-03T22:30:45+03:00"
+    }
+   },
    "kapak": "03-12/kapak-4.jpg"
   },
   {
