@@ -346,7 +346,7 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "kismen",
+   "durum": "paylasildi",
    "sonuc": {
     "instagram": {
      "deneme": 1,
@@ -354,6 +354,13 @@
      "link": "https://www.instagram.com/reel/Dgfq1oQhFmd/",
      "durum": "tamam",
      "zaman": "2026-12-03T20:30:46+03:00"
+    },
+    "facebook": {
+     "deneme": 1,
+     "id": "1168017145641045",
+     "link": "https://www.facebook.com/1168017145641045",
+     "durum": "tamam",
+     "zaman": "2026-12-03T20:30:53+03:00"
     }
    },
    "kapak": "03-12/sohbet-dmv-kapak.jpg",
