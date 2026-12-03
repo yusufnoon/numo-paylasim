@@ -314,8 +314,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "18084318869719295",
+     "link": "https://www.instagram.com/reel/DgfWS9OBtK4/",
+     "durum": "tamam",
+     "zaman": "2026-12-03T17:31:16+03:00"
+    }
+   },
    "kapak": "03-12/kapak-harf-cclu.jpg"
   },
   {
