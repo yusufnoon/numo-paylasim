@@ -411,7 +411,7 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "kismen",
+   "durum": "paylasildi",
    "sonuc": {
     "instagram": {
      "deneme": 1,
@@ -419,6 +419,13 @@
      "link": "https://www.instagram.com/reel/DghYs8Wh6hD/",
      "durum": "tamam",
      "zaman": "2026-12-04T12:30:33+03:00"
+    },
+    "facebook": {
+     "deneme": 1,
+     "id": "29617962967797710",
+     "link": "https://www.facebook.com/29617962967797710",
+     "durum": "tamam",
+     "zaman": "2026-12-04T12:30:40+03:00"
     }
    },
    "kapak": "04-12/kapak-8.jpg"
