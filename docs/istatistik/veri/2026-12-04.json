@@ -1,16 +1,16 @@
 {
- "guncelleme": "2026-12-04T07:45+03:00",
+ "guncelleme": "2026-12-04T13:47+03:00",
  "veri_gunu": "2026-12-03",
  "hatalar": [],
  "instagram": {
   "id": "17841447025057741",
   "followers_count": 2,
   "follows_count": 0,
-  "media_count": 16,
+  "media_count": 17,
   "username": "numoapp.tr",
   "dun": {
-   "reach": 407,
-   "views": 466,
+   "reach": 418,
+   "views": 476,
    "accounts_engaged": 2,
    "total_interactions": 9,
    "likes": 1,
@@ -33,6 +33,33 @@
  },
  "tiktok": null,
  "gonderiler": [
+  {
+   "sure_sn": 12.0,
+   "tamamlama_orani": 28.1,
+   "platform": "instagram",
+   "id": "18113635816907661",
+   "plan_id": "2026-12-04-1230-reels-8",
+   "tur": "Reels",
+   "zaman": "2026-12-04T09:30:26+0000",
+   "link": "https://www.instagram.com/reel/DghYs8Wh6hD/",
+   "baslik": "Tatilin üçüncü günü \"aslında burada bir iş kurulur\" diyen kişi.",
+   "begeni": 0,
+   "yorum": 0,
+   "reach": 31,
+   "views": 48,
+   "likes": 0,
+   "comments": 0,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3376,
+   "ig_reels_video_view_total_time": 97932,
+   "etkilesim_orani": 3.23,
+   "kaydetme_orani": 3.23,
+   "paylasma_orani": 0.0,
+   "saat_dilimi": "Öğle (12:30)",
+   "guvenilir": false
+  },
   {
    "sure_sn": 12.0,
    "tamamlama_orani": 34.0,
@@ -89,7 +116,7 @@
   },
   {
    "sure_sn": 7.0,
-   "tamamlama_orani": 27.8,
+   "tamamlama_orani": 29.4,
    "platform": "instagram",
    "id": "18084318869719295",
    "plan_id": "2026-12-03-1730-harf-cclu",
@@ -99,15 +126,15 @@
    "baslik": "Asansörde bile sohbet açar, bir saat sonra karşısındakinin bütün hayatını bilir.",
    "begeni": 0,
    "yorum": 0,
-   "reach": 76,
-   "views": 88,
+   "reach": 92,
+   "views": 105,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1946,
-   "ig_reels_video_view_total_time": 147945,
+   "ig_reels_avg_watch_time": 2055,
+   "ig_reels_video_view_total_time": 187087,
    "etkilesim_orani": 0.0,
    "kaydetme_orani": 0.0,
    "paylasma_orani": 0.0,
@@ -465,27 +492,27 @@
  "kirilim": {
   "platform": {
    "instagram": {
-    "adet": 16,
-    "ort_erisim": 96,
-    "ort_izlenme": 107,
-    "ort_etkilesim_orani": 0.72,
-    "ort_tamamlama_orani": 25.7,
-    "ort_kaydetme_orani": 0.06,
-    "ort_paylasma_orani": 0.28,
-    "toplam_kaydetme": 1,
+    "adet": 17,
+    "ort_erisim": 93,
+    "ort_izlenme": 105,
+    "ort_etkilesim_orani": 0.89,
+    "ort_tamamlama_orani": 26.0,
+    "ort_kaydetme_orani": 0.27,
+    "ort_paylasma_orani": 0.26,
+    "toplam_kaydetme": 2,
     "toplam_paylasma": 4
    }
   },
   "tur": {
    "Reels": {
-    "adet": 14,
-    "ort_erisim": 110,
-    "ort_izlenme": 123,
-    "ort_etkilesim_orani": 0.72,
-    "ort_tamamlama_orani": 25.7,
-    "ort_kaydetme_orani": 0.06,
-    "ort_paylasma_orani": 0.28,
-    "toplam_kaydetme": 1,
+    "adet": 15,
+    "ort_erisim": 105,
+    "ort_izlenme": 119,
+    "ort_etkilesim_orani": 0.89,
+    "ort_tamamlama_orani": 26.0,
+    "ort_kaydetme_orani": 0.27,
+    "ort_paylasma_orani": 0.26,
+    "toplam_kaydetme": 2,
     "toplam_paylasma": 4
    },
    "Kaydırmalı": {
@@ -501,6 +528,17 @@
    }
   },
   "saat_dilimi": {
+   "Öğle (12:30)": {
+    "adet": 4,
+    "ort_erisim": 95,
+    "ort_izlenme": 104,
+    "ort_etkilesim_orani": 1.02,
+    "ort_tamamlama_orani": 25.2,
+    "ort_kaydetme_orani": 0.81,
+    "ort_paylasma_orani": 0.0,
+    "toplam_kaydetme": 1,
+    "toplam_paylasma": 0
+   },
    "Gece (22:30)": {
     "adet": 3,
     "ort_erisim": 116,
@@ -525,21 +563,10 @@
    },
    "Akşamüstü (17:30)": {
     "adet": 3,
-    "ort_erisim": 93,
-    "ort_izlenme": 101,
+    "ort_erisim": 98,
+    "ort_izlenme": 106,
     "ort_etkilesim_orani": 0.0,
-    "ort_tamamlama_orani": 21.3,
-    "ort_kaydetme_orani": 0.0,
-    "ort_paylasma_orani": 0.0,
-    "toplam_kaydetme": 0,
-    "toplam_paylasma": 0
-   },
-   "Öğle (12:30)": {
-    "adet": 3,
-    "ort_erisim": 117,
-    "ort_izlenme": 123,
-    "ort_etkilesim_orani": 0.28,
-    "ort_tamamlama_orani": 24.3,
+    "ort_tamamlama_orani": 21.9,
     "ort_kaydetme_orani": 0.0,
     "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
@@ -551,7 +578,7 @@
   "18656445952000396",
   "18112065233565911",
   "17990603477889510",
-  "18118369901175411",
-  "17921728953555689"
+  "18113635816907661",
+  "18118369901175411"
  ]
 }
