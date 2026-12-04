@@ -443,8 +443,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "18122153912099281",
+     "link": "https://www.instagram.com/reel/DgiEOv-AS1z/",
+     "durum": "tamam",
+     "zaman": "2026-12-04T18:51:06+03:00"
+    }
+   },
    "kapak": "04-12/kapak-harf-en.jpg"
   },
   {
