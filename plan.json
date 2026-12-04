@@ -475,9 +475,10 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
+   "durum": "kacirildi",
    "sonuc": {},
-   "kapak": "04-12/kapak-trend-siralama.jpg"
+   "kapak": "04-12/kapak-trend-siralama.jpg",
+   "not": "05.12 02:02 itibarıyla 3:00:00 gecikti, otomatik paylaşılmadı."
   },
   {
    "id": "2026-12-04-2230-reels-iir",
