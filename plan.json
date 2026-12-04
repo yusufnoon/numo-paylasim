@@ -493,9 +493,10 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
+   "durum": "kacirildi",
    "sonuc": {},
-   "kapak": "04-12/kapak-iir.jpg"
+   "kapak": "04-12/kapak-iir.jpg",
+   "not": "05.12 02:02 itibarıyla 3:00:00 gecikti, otomatik paylaşılmadı."
   },
   {
    "id": "2026-12-05-1230-reels-9",
