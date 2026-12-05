@@ -565,7 +565,7 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "kismen",
+   "durum": "paylasildi",
    "sonuc": {
     "instagram": {
      "deneme": 1,
@@ -573,6 +573,13 @@
      "link": "https://www.instagram.com/reel/DglQL7-heCj/",
      "durum": "tamam",
      "zaman": "2026-12-06T00:33:31+03:00"
+    },
+    "facebook": {
+     "deneme": 1,
+     "id": "1171981358648036",
+     "link": "https://www.facebook.com/1171981358648036",
+     "durum": "tamam",
+     "zaman": "2026-12-06T00:33:37+03:00"
     }
    },
    "kapak": "05-12/kapak-ajss.jpg"
