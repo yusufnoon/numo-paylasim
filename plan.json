@@ -565,8 +565,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "18172637458487712",
+     "link": "https://www.instagram.com/reel/DglQL7-heCj/",
+     "durum": "tamam",
+     "zaman": "2026-12-06T00:33:31+03:00"
+    }
+   },
    "kapak": "05-12/kapak-ajss.jpg"
   },
   {
