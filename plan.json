@@ -529,9 +529,10 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
+   "durum": "kacirildi",
    "sonuc": {},
-   "kapak": "05-12/kapak-harf-foo.jpg"
+   "kapak": "05-12/kapak-harf-foo.jpg",
+   "not": "06.12 00:32 itibarıyla 3:00:00 gecikti, otomatik paylaşılmadı."
   },
   {
    "id": "2026-12-05-tatil",
