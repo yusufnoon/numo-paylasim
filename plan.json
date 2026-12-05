@@ -511,9 +511,10 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
+   "durum": "kacirildi",
    "sonuc": {},
-   "kapak": "05-12/kapak-9.jpg"
+   "kapak": "05-12/kapak-9.jpg",
+   "not": "05.12 16:38 itibarıyla 3:00:00 gecikti, otomatik paylaşılmadı."
   },
   {
    "id": "2026-12-05-1730-harf-foo",
