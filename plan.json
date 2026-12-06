@@ -629,9 +629,10 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
+   "durum": "kacirildi",
    "sonuc": {},
-   "kapak": "06-12/kapak-harf-hz.jpg"
+   "kapak": "06-12/kapak-harf-hz.jpg",
+   "not": "06.12 22:30 itibarıyla 3:00:00 gecikti, otomatik paylaşılmadı."
   },
   {
    "id": "2026-12-06-liste",
