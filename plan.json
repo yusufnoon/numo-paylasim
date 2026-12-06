@@ -680,7 +680,7 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "kismen",
+   "durum": "paylasildi",
    "sonuc": {
     "instagram": {
      "deneme": 1,
@@ -688,6 +688,13 @@
      "link": "https://www.instagram.com/reel/DgnnGv_uB5H/",
      "durum": "tamam",
      "zaman": "2026-12-06T22:32:04+03:00"
+    },
+    "facebook": {
+     "deneme": 1,
+     "id": "1510251070975212",
+     "link": "https://www.facebook.com/1510251070975212",
+     "durum": "tamam",
+     "zaman": "2026-12-06T22:32:10+03:00"
     }
    },
    "kapak": "06-12/kapak-bkt.jpg"
