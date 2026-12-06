@@ -647,7 +647,7 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "kismen",
+   "durum": "paylasildi",
    "sonuc": {
     "instagram": {
      "deneme": 1,
@@ -655,6 +655,13 @@
      "link": "https://www.instagram.com/reel/DgnnAjRB55Z/",
      "durum": "tamam",
      "zaman": "2026-12-06T22:31:12+03:00"
+    },
+    "facebook": {
+     "deneme": 1,
+     "id": "1049040658226451",
+     "link": "https://www.facebook.com/1049040658226451",
+     "durum": "tamam",
+     "zaman": "2026-12-06T22:31:19+03:00"
     }
    },
    "kapak": "06-12/liste-gpy-kapak.jpg",
