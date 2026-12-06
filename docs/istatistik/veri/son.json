@@ -1,23 +1,23 @@
 {
- "guncelleme": "2026-12-05T15:32+03:00",
- "veri_gunu": "2026-12-04",
+ "guncelleme": "2026-12-06T05:41+03:00",
+ "veri_gunu": "2026-12-05",
  "hatalar": [],
  "instagram": {
   "id": "17841447025057741",
   "followers_count": 2,
-  "follows_count": 1,
-  "media_count": 18,
+  "follows_count": 2,
+  "media_count": 19,
   "username": "numoapp.tr",
   "dun": {
-   "reach": 219,
-   "views": 247,
-   "accounts_engaged": 2,
-   "total_interactions": 1,
+   "reach": 101,
+   "views": 113,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "saves": 1,
-   "profile_views": 1,
+   "saves": 0,
+   "profile_views": 0,
    "website_clicks": 0
   }
  },
@@ -33,6 +33,33 @@
  },
  "tiktok": null,
  "gonderiler": [
+  {
+   "sure_sn": 12.0,
+   "tamamlama_orani": 20.3,
+   "platform": "instagram",
+   "id": "18172637458487712",
+   "plan_id": "2026-12-05-2230-reels-ajss",
+   "tur": "Reels",
+   "zaman": "2026-12-05T21:33:29+0000",
+   "link": "https://www.instagram.com/reel/DglQL7-heCj/",
+   "baslik": "Grupta herkes \"fark etmez\" der, son kararı yine o verir.",
+   "begeni": 0,
+   "yorum": 0,
+   "reach": 101,
+   "views": 112,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2435,
+   "ig_reels_video_view_total_time": 248444,
+   "etkilesim_orani": 0.0,
+   "kaydetme_orani": 0.0,
+   "paylasma_orani": 0.0,
+   "saat_dilimi": "Öğle (12:30)",
+   "guvenilir": false
+  },
   {
    "sure_sn": 7.0,
    "tamamlama_orani": 25.5,
@@ -474,7 +501,7 @@
    "begeni": 0,
    "yorum": 0,
    "reach": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -519,26 +546,26 @@
  "kirilim": {
   "platform": {
    "instagram": {
-    "adet": 18,
+    "adet": 19,
     "ort_erisim": 98,
     "ort_izlenme": 110,
-    "ort_etkilesim_orani": 0.69,
-    "ort_tamamlama_orani": 25.9,
-    "ort_kaydetme_orani": 0.11,
-    "ort_paylasma_orani": 0.24,
+    "ort_etkilesim_orani": 0.65,
+    "ort_tamamlama_orani": 25.6,
+    "ort_kaydetme_orani": 0.1,
+    "ort_paylasma_orani": 0.23,
     "toplam_kaydetme": 2,
     "toplam_paylasma": 4
    }
   },
   "tur": {
    "Reels": {
-    "adet": 16,
+    "adet": 17,
     "ort_erisim": 110,
-    "ort_izlenme": 124,
-    "ort_etkilesim_orani": 0.69,
-    "ort_tamamlama_orani": 25.9,
-    "ort_kaydetme_orani": 0.11,
-    "ort_paylasma_orani": 0.24,
+    "ort_izlenme": 123,
+    "ort_etkilesim_orani": 0.65,
+    "ort_tamamlama_orani": 25.6,
+    "ort_kaydetme_orani": 0.1,
+    "ort_paylasma_orani": 0.23,
     "toplam_kaydetme": 2,
     "toplam_paylasma": 4
    },
@@ -555,6 +582,17 @@
    }
   },
   "saat_dilimi": {
+   "Öğle (12:30)": {
+    "adet": 5,
+    "ort_erisim": 112,
+    "ort_izlenme": 120,
+    "ort_etkilesim_orani": 0.36,
+    "ort_tamamlama_orani": 24.1,
+    "ort_kaydetme_orani": 0.19,
+    "ort_paylasma_orani": 0.0,
+    "toplam_kaydetme": 1,
+    "toplam_paylasma": 0
+   },
    "Akşamüstü (17:30)": {
     "adet": 4,
     "ort_erisim": 101,
@@ -564,17 +602,6 @@
     "ort_kaydetme_orani": 0.0,
     "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
-    "toplam_paylasma": 0
-   },
-   "Öğle (12:30)": {
-    "adet": 4,
-    "ort_erisim": 114,
-    "ort_izlenme": 122,
-    "ort_etkilesim_orani": 0.45,
-    "ort_tamamlama_orani": 25.1,
-    "ort_kaydetme_orani": 0.23,
-    "ort_paylasma_orani": 0.0,
-    "toplam_kaydetme": 1,
     "toplam_paylasma": 0
    },
    "Gece (22:30)": {
@@ -591,7 +618,7 @@
    "Akşam (20:30)": {
     "adet": 7,
     "ort_erisim": 80,
-    "ort_izlenme": 94,
+    "ort_izlenme": 95,
     "ort_etkilesim_orani": 1.84,
     "ort_tamamlama_orani": 28.0,
     "ort_kaydetme_orani": 0.17,
