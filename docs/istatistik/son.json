@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-06T05:41+03:00",
+ "guncelleme": "2026-12-06T15:31+03:00",
  "veri_gunu": "2026-12-05",
  "hatalar": [],
  "instagram": {
   "id": "17841447025057741",
   "followers_count": 2,
   "follows_count": 2,
-  "media_count": 19,
+  "media_count": 20,
   "username": "numoapp.tr",
   "dun": {
    "reach": 101,
@@ -33,6 +33,33 @@
  },
  "tiktok": null,
  "gonderiler": [
+  {
+   "sure_sn": 12.0,
+   "tamamlama_orani": 24.0,
+   "platform": "instagram",
+   "id": "18136399639836060",
+   "plan_id": "2026-12-06-1230-reels-2",
+   "tur": "Reels",
+   "zaman": "2026-12-06T11:31:13+0000",
+   "link": "https://www.instagram.com/reel/DgmwF_QKFV9/",
+   "baslik": "Kavga bitti mi? Bitti. Kim barıştırdı? Yine o.",
+   "begeni": 0,
+   "yorum": 0,
+   "reach": 23,
+   "views": 36,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2879,
+   "ig_reels_video_view_total_time": 69117,
+   "etkilesim_orani": 0.0,
+   "kaydetme_orani": 0.0,
+   "paylasma_orani": 0.0,
+   "saat_dilimi": "Öğle (12:30)",
+   "guvenilir": false
+  },
   {
    "sure_sn": 12.0,
    "tamamlama_orani": 20.3,
@@ -546,26 +573,26 @@
  "kirilim": {
   "platform": {
    "instagram": {
-    "adet": 19,
-    "ort_erisim": 98,
-    "ort_izlenme": 110,
-    "ort_etkilesim_orani": 0.65,
-    "ort_tamamlama_orani": 25.6,
+    "adet": 20,
+    "ort_erisim": 95,
+    "ort_izlenme": 106,
+    "ort_etkilesim_orani": 0.61,
+    "ort_tamamlama_orani": 25.5,
     "ort_kaydetme_orani": 0.1,
-    "ort_paylasma_orani": 0.23,
+    "ort_paylasma_orani": 0.22,
     "toplam_kaydetme": 2,
     "toplam_paylasma": 4
    }
   },
   "tur": {
    "Reels": {
-    "adet": 17,
-    "ort_erisim": 110,
-    "ort_izlenme": 123,
-    "ort_etkilesim_orani": 0.65,
-    "ort_tamamlama_orani": 25.6,
+    "adet": 18,
+    "ort_erisim": 105,
+    "ort_izlenme": 118,
+    "ort_etkilesim_orani": 0.61,
+    "ort_tamamlama_orani": 25.5,
     "ort_kaydetme_orani": 0.1,
-    "ort_paylasma_orani": 0.23,
+    "ort_paylasma_orani": 0.22,
     "toplam_kaydetme": 2,
     "toplam_paylasma": 4
    },
@@ -583,12 +610,12 @@
   },
   "saat_dilimi": {
    "Öğle (12:30)": {
-    "adet": 5,
-    "ort_erisim": 112,
-    "ort_izlenme": 120,
-    "ort_etkilesim_orani": 0.36,
+    "adet": 6,
+    "ort_erisim": 97,
+    "ort_izlenme": 106,
+    "ort_etkilesim_orani": 0.3,
     "ort_tamamlama_orani": 24.1,
-    "ort_kaydetme_orani": 0.19,
+    "ort_kaydetme_orani": 0.15,
     "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 1,
     "toplam_paylasma": 0
