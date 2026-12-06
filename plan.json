@@ -647,8 +647,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "17979681573175166",
+     "link": "https://www.instagram.com/reel/DgnnAjRB55Z/",
+     "durum": "tamam",
+     "zaman": "2026-12-06T22:31:12+03:00"
+    }
+   },
    "kapak": "06-12/liste-gpy-kapak.jpg",
    "not": "1 Ara: görselden reels'e çevrildi (takipçi 0 iken görsel/kaydırmalı erişim almıyor). Eski görsel: 06-12/liste-gpy.jpg"
   },
