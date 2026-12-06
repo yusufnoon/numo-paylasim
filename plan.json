@@ -680,8 +680,16 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "bekliyor",
-   "sonuc": {},
+   "durum": "kismen",
+   "sonuc": {
+    "instagram": {
+     "deneme": 1,
+     "id": "18176845276499917",
+     "link": "https://www.instagram.com/reel/DgnnGv_uB5H/",
+     "durum": "tamam",
+     "zaman": "2026-12-06T22:32:04+03:00"
+    }
+   },
    "kapak": "06-12/kapak-bkt.jpg"
   },
   {
