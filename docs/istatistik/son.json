@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-07T05:51+03:00",
+ "guncelleme": "2026-12-07T17:07+03:00",
  "veri_gunu": "2026-12-06",
  "hatalar": [],
  "instagram": {
   "id": "17841447025057741",
   "followers_count": 2,
   "follows_count": 2,
-  "media_count": 22,
+  "media_count": 23,
   "username": "numoapp.tr",
   "dun": {
-   "reach": 303,
+   "reach": 305,
    "views": 333,
    "accounts_engaged": 1,
    "total_interactions": 0,
@@ -33,6 +33,33 @@
  },
  "tiktok": null,
  "gonderiler": [
+  {
+   "sure_sn": 14.0,
+   "tamamlama_orani": 22.6,
+   "platform": "instagram",
+   "id": "18123618418961916",
+   "plan_id": "2026-12-07-1230-trend-uyum",
+   "tur": "Reels",
+   "zaman": "2026-12-07T10:30:07+0000",
+   "link": "https://www.instagram.com/reel/DgpN6CJvkDK/",
+   "baslik": "Sevgilin, en yakın arkadaşın, annen… Kim olursa.",
+   "begeni": 0,
+   "yorum": 0,
+   "reach": 107,
+   "views": 124,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3161,
+   "ig_reels_video_view_total_time": 338284,
+   "etkilesim_orani": 0.93,
+   "kaydetme_orani": 0.0,
+   "paylasma_orani": 0.93,
+   "saat_dilimi": "Öğle (12:30)",
+   "guvenilir": false
+  },
   {
    "sure_sn": 12.0,
    "tamamlama_orani": 22.5,
@@ -448,7 +475,7 @@
    "baslik": "Kâğıt kalem al, 10 saniye sürüyor.",
    "begeni": 1,
    "yorum": 0,
-   "reach": 119,
+   "reach": 120,
    "views": 131,
    "likes": 1,
    "comments": 0,
@@ -457,8 +484,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3064,
    "ig_reels_video_view_total_time": 373894,
-   "etkilesim_orani": 1.68,
-   "kaydetme_orani": 0.84,
+   "etkilesim_orani": 1.67,
+   "kaydetme_orani": 0.83,
    "paylasma_orani": 0.0,
    "saat_dilimi": "Akşam (20:30)",
    "guvenilir": false
@@ -627,28 +654,28 @@
  "kirilim": {
   "platform": {
    "instagram": {
-    "adet": 22,
+    "adet": 23,
     "ort_erisim": 99,
-    "ort_izlenme": 110,
-    "ort_etkilesim_orani": 0.55,
-    "ort_tamamlama_orani": 24.8,
-    "ort_kaydetme_orani": 0.09,
-    "ort_paylasma_orani": 0.19,
+    "ort_izlenme": 111,
+    "ort_etkilesim_orani": 0.57,
+    "ort_tamamlama_orani": 24.7,
+    "ort_kaydetme_orani": 0.08,
+    "ort_paylasma_orani": 0.23,
     "toplam_kaydetme": 2,
-    "toplam_paylasma": 4
+    "toplam_paylasma": 5
    }
   },
   "tur": {
    "Reels": {
-    "adet": 20,
+    "adet": 21,
     "ort_erisim": 109,
     "ort_izlenme": 121,
-    "ort_etkilesim_orani": 0.55,
-    "ort_tamamlama_orani": 24.8,
-    "ort_kaydetme_orani": 0.09,
-    "ort_paylasma_orani": 0.19,
+    "ort_etkilesim_orani": 0.57,
+    "ort_tamamlama_orani": 24.7,
+    "ort_kaydetme_orani": 0.08,
+    "ort_paylasma_orani": 0.23,
     "toplam_kaydetme": 2,
-    "toplam_paylasma": 4
+    "toplam_paylasma": 5
    },
    "Kaydırmalı": {
     "adet": 2,
@@ -663,6 +690,17 @@
    }
   },
   "saat_dilimi": {
+   "Öğle (12:30)": {
+    "adet": 7,
+    "ort_erisim": 109,
+    "ort_izlenme": 119,
+    "ort_etkilesim_orani": 0.39,
+    "ort_tamamlama_orani": 23.3,
+    "ort_kaydetme_orani": 0.13,
+    "ort_paylasma_orani": 0.13,
+    "toplam_kaydetme": 1,
+    "toplam_paylasma": 1
+   },
    "Gece (22:30)": {
     "adet": 5,
     "ort_erisim": 112,
@@ -672,17 +710,6 @@
     "ort_kaydetme_orani": 0.0,
     "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
-    "toplam_paylasma": 0
-   },
-   "Öğle (12:30)": {
-    "adet": 6,
-    "ort_erisim": 110,
-    "ort_izlenme": 118,
-    "ort_etkilesim_orani": 0.3,
-    "ort_tamamlama_orani": 23.5,
-    "ort_kaydetme_orani": 0.15,
-    "ort_paylasma_orani": 0.0,
-    "toplam_kaydetme": 1,
     "toplam_paylasma": 0
    },
    "Akşamüstü (17:30)": {
@@ -712,8 +739,8 @@
  "en_iyi": [
   "18656445952000396",
   "18112065233565911",
+  "18123618418961916",
   "17990603477889510",
-  "18113635816907661",
-  "18118369901175411"
+  "18113635816907661"
  ]
 }
