@@ -712,7 +712,7 @@
     "facebook"
    ],
    "onay": true,
-   "durum": "kismen",
+   "durum": "paylasildi",
    "sonuc": {
     "instagram": {
      "deneme": 1,
@@ -720,6 +720,13 @@
      "link": "https://www.instagram.com/reel/DgpN6CJvkDK/",
      "durum": "tamam",
      "zaman": "2026-12-07T13:30:14+03:00"
+    },
+    "facebook": {
+     "deneme": 1,
+     "id": "2379856496145722",
+     "link": "https://www.facebook.com/2379856496145722",
+     "durum": "tamam",
+     "zaman": "2026-12-07T13:30:21+03:00"
     }
    },
    "kapak": "07-12/kapak-trend-uyum.jpg"
