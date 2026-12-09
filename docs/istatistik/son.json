@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-08T17:50+03:00",
- "veri_gunu": "2026-12-07",
+ "guncelleme": "2026-12-09T09:05+03:00",
+ "veri_gunu": "2026-12-08",
  "hatalar": [],
  "instagram": {
   "id": "17841447025057741",
@@ -9,13 +9,13 @@
   "media_count": 23,
   "username": "numoapp.tr",
   "dun": {
-   "reach": 107,
-   "views": 122,
-   "accounts_engaged": 1,
-   "total_interactions": 2,
+   "reach": 1,
+   "views": 1,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
    "likes": 0,
    "comments": 0,
-   "shares": 1,
+   "shares": 0,
    "saves": 0,
    "profile_views": 0,
    "website_clicks": 0
@@ -35,7 +35,7 @@
  "gonderiler": [
   {
    "sure_sn": 14.0,
-   "tamamlama_orani": 22.6,
+   "tamamlama_orani": 22.4,
    "platform": "instagram",
    "id": "18123618418961916",
    "plan_id": "2026-12-07-1230-trend-uyum",
@@ -45,15 +45,15 @@
    "baslik": "Sevgilin, en yakın arkadaşın, annen… Kim olursa.",
    "begeni": 0,
    "yorum": 0,
-   "reach": 107,
-   "views": 124,
+   "reach": 108,
+   "views": 125,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3161,
-   "ig_reels_video_view_total_time": 338284,
+   "ig_reels_avg_watch_time": 3143,
+   "ig_reels_video_view_total_time": 339511,
    "etkilesim_orani": 0.93,
    "kaydetme_orani": 0.0,
    "paylasma_orani": 0.93,
@@ -655,7 +655,7 @@
   "platform": {
    "instagram": {
     "adet": 23,
-    "ort_erisim": 99,
+    "ort_erisim": 100,
     "ort_izlenme": 111,
     "ort_etkilesim_orani": 0.57,
     "ort_tamamlama_orani": 24.7,
