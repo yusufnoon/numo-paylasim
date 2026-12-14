@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T12:40+03:00",
+ "guncelleme": "2026-12-14T22:58+03:00",
  "veri_gunu": "2026-12-13",
  "hatalar": [],
  "instagram": {
@@ -22,10 +22,10 @@
   }
  },
  "facebook": {
-  "name": "Numo",
-  "followers_count": 0,
-  "fan_count": 0,
   "id": "1177751438765971",
+  "name": "Numo",
+  "fan_count": 0,
+  "followers_count": 0,
   "dun": {
    "page_views_total": 0,
    "page_post_engagements": 0
@@ -72,15 +72,15 @@
    "baslik": "Mesajı yazar, siler, yine yazar. Gönderince telefonu ters çevirir.",
    "begeni": 0,
    "yorum": 0,
-   "reach": 102,
-   "views": 110,
+   "reach": 103,
+   "views": 112,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2699,
-   "ig_reels_video_view_total_time": 275367,
+   "ig_reels_video_view_total_time": 278078,
    "etkilesim_orani": 0.0,
    "kaydetme_orani": 0.0,
    "paylasma_orani": 0.0,
@@ -367,8 +367,8 @@
    "baslik": "Adın hangi harfle başlıyor? İkinci sayfada hepsi var.",
    "begeni": 0,
    "yorum": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "saved": 0,
@@ -376,9 +376,9 @@
    "total_interactions": 0,
    "profile_visits": 0,
    "follows": 0,
-   "etkilesim_orani": null,
-   "kaydetme_orani": null,
-   "paylasma_orani": null,
+   "etkilesim_orani": 0.0,
+   "kaydetme_orani": 0.0,
+   "paylasma_orani": 0.0,
    "saat_dilimi": "Akşam (20:30)",
    "guvenilir": false
   },
@@ -657,10 +657,10 @@
     "adet": 23,
     "ort_erisim": 100,
     "ort_izlenme": 111,
-    "ort_etkilesim_orani": 0.56,
+    "ort_etkilesim_orani": 0.54,
     "ort_tamamlama_orani": 24.7,
     "ort_kaydetme_orani": 0.08,
-    "ort_paylasma_orani": 0.23,
+    "ort_paylasma_orani": 0.22,
     "toplam_kaydetme": 2,
     "toplam_paylasma": 5
    }
@@ -669,7 +669,7 @@
    "Reels": {
     "adet": 21,
     "ort_erisim": 109,
-    "ort_izlenme": 121,
+    "ort_izlenme": 122,
     "ort_etkilesim_orani": 0.56,
     "ort_tamamlama_orani": 24.7,
     "ort_kaydetme_orani": 0.08,
@@ -680,11 +680,11 @@
    "Kaydırmalı": {
     "adet": 2,
     "ort_erisim": 0,
-    "ort_izlenme": 0,
-    "ort_etkilesim_orani": null,
+    "ort_izlenme": 1,
+    "ort_etkilesim_orani": 0.0,
     "ort_tamamlama_orani": null,
-    "ort_kaydetme_orani": null,
-    "ort_paylasma_orani": null,
+    "ort_kaydetme_orani": 0.0,
+    "ort_paylasma_orani": 0.0,
     "toplam_kaydetme": 0,
     "toplam_paylasma": 0
    }
@@ -727,10 +727,10 @@
     "adet": 7,
     "ort_erisim": 80,
     "ort_izlenme": 95,
-    "ort_etkilesim_orani": 1.83,
+    "ort_etkilesim_orani": 1.53,
     "ort_tamamlama_orani": 27.9,
-    "ort_kaydetme_orani": 0.17,
-    "ort_paylasma_orani": 0.78,
+    "ort_kaydetme_orani": 0.14,
+    "ort_paylasma_orani": 0.65,
     "toplam_kaydetme": 1,
     "toplam_paylasma": 4
    }
