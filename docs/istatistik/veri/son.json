@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-14T22:58+03:00",
- "veri_gunu": "2026-12-13",
+ "guncelleme": "2026-12-15T18:40+03:00",
+ "veri_gunu": "2026-12-14",
  "hatalar": [],
  "instagram": {
   "id": "17841447025057741",
@@ -9,8 +9,8 @@
   "media_count": 23,
   "username": "numoapp.tr",
   "dun": {
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 3,
    "accounts_engaged": 0,
    "total_interactions": 0,
    "likes": 0,
@@ -22,10 +22,10 @@
   }
  },
  "facebook": {
-  "id": "1177751438765971",
   "name": "Numo",
-  "fan_count": 0,
   "followers_count": 0,
+  "fan_count": 0,
+  "id": "1177751438765971",
   "dun": {
    "page_views_total": 0,
    "page_post_engagements": 0
